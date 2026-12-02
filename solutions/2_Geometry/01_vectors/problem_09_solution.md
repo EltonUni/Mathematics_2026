@@ -24,7 +24,7 @@ For the given vectors $u = (1, 2, 0)$ and $v = (0, 1, 3)$:
 For any two vectors $a = (a_1, a_2, a_3)$ and $b = (b_1, b_2, b_3)$ in $\mathbb{R}^3$, the **cross product** $a \times b$ is a vector in $\mathbb{R}^3$ defined via the formal $3 \times 3$ determinant expansion along the standard unit basis vectors $\mathbf{i} = (1, 0, 0)$, $\mathbf{j} = (0, 1, 0)$, and $\mathbf{k} = (0, 0, 1)$:
 
 $$
-a \times b = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k}\\ a_1 & a_2 & a_3\\ b_1 & b_2 & b_3 \end{vmatrix} = \begin{vmatrix} a_2 & a_3 \\ b_2 & b_3 \end{vmatrix}\mathbf{i} - \begin{vmatrix} a_1 & a_3 \\ b_1 & b_3 \end{vmatrix}\mathbf{j} + \begin{vmatrix} a_1 & a_2 \\ b_1 & b_2 \end{vmatrix}\mathbf{k},
+a \times b = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \cr a_1 & a_2 & a_3 \cr b_1 & b_2 & b_3 \end{vmatrix} = \begin{vmatrix} a_2 & a_3 \cr b_2 & b_3 \end{vmatrix}\mathbf{i} - \begin{vmatrix} a_1 & a_3 \cr b_1 & b_3 \end{vmatrix}\mathbf{j} + \begin{vmatrix} a_1 & a_2 \cr b_1 & b_2 \end{vmatrix}\mathbf{k},
 $$
 
 which expands in component form to:
@@ -45,13 +45,15 @@ $$
 Substitute $u = (1, 2, 0)$ into the second row and $v = (0, 1, 3)$ into the third row of the determinant:
 
 $$
-\begin{aligned}
-u \times v &= \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k}\\ 1 & 2 & 0\\ 0 & 1 & 3 \end{vmatrix}\\[6pt]
-&= \begin{vmatrix} 2 & 0 \\ 1 & 3 \end{vmatrix}\mathbf{i} - \begin{vmatrix} 1 & 0 \\ 0 & 3 \end{vmatrix}\mathbf{j} + \begin{vmatrix} 1 & 2 \\ 0 & 1 \end{vmatrix}\mathbf{k}\\[6pt]
-&= (2 \cdot 3 - 0 \cdot 1)\mathbf{i} - (1 \cdot 3 - 0 \cdot 0)\mathbf{j} + (1 \cdot 1 - 2 \cdot 0)\mathbf{k}\\[6pt]
-&= 6\mathbf{i} - 3\mathbf{j} + 1\mathbf{k}\\[6pt]
-&= (6, -3, 1).
-\end{aligned}
+u \times v = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \cr 1 & 2 & 0 \cr 0 & 1 & 3 \end{vmatrix} = \begin{vmatrix} 2 & 0 \cr 1 & 3 \end{vmatrix}\mathbf{i} - \begin{vmatrix} 1 & 0 \cr 0 & 3 \end{vmatrix}\mathbf{j} + \begin{vmatrix} 1 & 2 \cr 0 & 1 \end{vmatrix}\mathbf{k}
+$$
+
+$$
+= (2 \cdot 3 - 0 \cdot 1)\mathbf{i} - (1 \cdot 3 - 0 \cdot 0)\mathbf{j} + (1 \cdot 1 - 2 \cdot 0)\mathbf{k}
+$$
+
+$$
+= 6\mathbf{i} - 3\mathbf{j} + 1\mathbf{k} = (6, -3, 1).
 $$
 
 Therefore:
@@ -75,23 +77,13 @@ Now apply the orthogonality criterion ($x \perp y \iff x \cdot y = 0$) to test $
 **1. Dot product with $u = (1, 2, 0)$:**
 
 $$
-\begin{aligned}
-(u \times v) \cdot u &= (6, -3, 1) \cdot (1, 2, 0)\\
-&= 6 \cdot 1 + (-3) \cdot 2 + 1 \cdot 0\\
-&= 6 - 6 + 0\\
-&= 0. \quad \checkmark
-\end{aligned}
+(u \times v) \cdot u = (6, -3, 1) \cdot (1, 2, 0) = 6 \cdot 1 + (-3) \cdot 2 + 1 \cdot 0 = 6 - 6 + 0 = 0. \quad \checkmark
 $$
 
 **2. Dot product with $v = (0, 1, 3)$:**
 
 $$
-\begin{aligned}
-(u \times v) \cdot v &= (6, -3, 1) \cdot (0, 1, 3)\\
-&= 6 \cdot 0 + (-3) \cdot 1 + 1 \cdot 3\\
-&= 0 - 3 + 3\\
-&= 0. \quad \checkmark
-\end{aligned}
+(u \times v) \cdot v = (6, -3, 1) \cdot (0, 1, 3) = 6 \cdot 0 + (-3) \cdot 1 + 1 \cdot 3 = 0 - 3 + 3 = 0. \quad \checkmark
 $$
 
 Since both dot products equal $0$ and all three vectors are nonzero, $u \times v$ is confirmed to be perpendicular to both $u$ and $v$.
@@ -103,13 +95,15 @@ Since both dot products equal $0$ and all three vectors are nonzero, $u \times v
 Place $v = (0, 1, 3)$ in the second row and $u = (1, 2, 0)$ in the third row of the determinant:
 
 $$
-\begin{aligned}
-v \times u &= \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k}\\ 0 & 1 & 3\\ 1 & 2 & 0 \end{vmatrix}\\[6pt]
-&= \begin{vmatrix} 1 & 3 \\ 2 & 0 \end{vmatrix}\mathbf{i} - \begin{vmatrix} 0 & 3 \\ 1 & 0 \end{vmatrix}\mathbf{j} + \begin{vmatrix} 0 & 1 \\ 1 & 2 \end{vmatrix}\mathbf{k}\\[6pt]
-&= (1 \cdot 0 - 3 \cdot 2)\mathbf{i} - (0 \cdot 0 - 3 \cdot 1)\mathbf{j} + (0 \cdot 2 - 1 \cdot 1)\mathbf{k}\\[6pt]
-&= -6\mathbf{i} + 3\mathbf{j} - 1\mathbf{k}\\[6pt]
-&= (-6, 3, -1).
-\end{aligned}
+v \times u = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \cr 0 & 1 & 3 \cr 1 & 2 & 0 \end{vmatrix} = \begin{vmatrix} 1 & 3 \cr 2 & 0 \end{vmatrix}\mathbf{i} - \begin{vmatrix} 0 & 3 \cr 1 & 0 \end{vmatrix}\mathbf{j} + \begin{vmatrix} 0 & 1 \cr 1 & 2 \end{vmatrix}\mathbf{k}
+$$
+
+$$
+= (1 \cdot 0 - 3 \cdot 2)\mathbf{i} - (0 \cdot 0 - 3 \cdot 1)\mathbf{j} + (0 \cdot 2 - 1 \cdot 1)\mathbf{k}
+$$
+
+$$
+= -6\mathbf{i} + 3\mathbf{j} - 1\mathbf{k} = (-6, 3, -1).
 $$
 
 Therefore:
