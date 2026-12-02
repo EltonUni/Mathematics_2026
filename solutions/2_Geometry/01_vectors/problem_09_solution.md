@@ -4,9 +4,7 @@
 
 Consider the two vectors in $\mathbb{R}^3$:
 
-$$
-u = (1, 2, 0), \qquad v = (0, 1, 3).
-$$
+$$u = (1, 2, 0), \qquad v = (0, 1, 3).$$
 
 ## Problem statement
 
@@ -23,15 +21,11 @@ For the given vectors $u = (1, 2, 0)$ and $v = (0, 1, 3)$:
 
 For any two vectors $a = (a_1, a_2, a_3)$ and $b = (b_1, b_2, b_3)$ in $\mathbb{R}^3$, the **cross product** $a \times b$ is a vector in $\mathbb{R}^3$ defined via the formal $3 \times 3$ determinant expansion along the standard unit basis vectors $\mathbf{i} = (1, 0, 0)$, $\mathbf{j} = (0, 1, 0)$, and $\mathbf{k} = (0, 0, 1)$:
 
-$$
-a \times b = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \cr a_1 & a_2 & a_3 \cr b_1 & b_2 & b_3 \end{vmatrix} = \begin{vmatrix} a_2 & a_3 \cr b_2 & b_3 \end{vmatrix}\mathbf{i} - \begin{vmatrix} a_1 & a_3 \cr b_1 & b_3 \end{vmatrix}\mathbf{j} + \begin{vmatrix} a_1 & a_2 \cr b_1 & b_2 \end{vmatrix}\mathbf{k},
-$$
+$$a \times b = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \cr a_1 & a_2 & a_3 \cr b_1 & b_2 & b_3 \end{vmatrix} = \begin{vmatrix} a_2 & a_3 \cr b_2 & b_3 \end{vmatrix}\mathbf{i} - \begin{vmatrix} a_1 & a_3 \cr b_1 & b_3 \end{vmatrix}\mathbf{j} + \begin{vmatrix} a_1 & a_2 \cr b_1 & b_2 \end{vmatrix}\mathbf{k},$$
 
 which expands in component form to:
 
-$$
-a \times b = (a_2 b_3 - a_3 b_2,\ -(a_1 b_3 - a_3 b_1),\ a_1 b_2 - a_2 b_1).
-$$
+$$a \times b = (a_2 b_3 - a_3 b_2,\ -(a_1 b_3 - a_3 b_1),\ a_1 b_2 - a_2 b_1).$$
 
 **Key geometric properties:**
 - **Orthogonality:** Whenever $a$ and $b$ are not collinear, $a \times b$ is a nonzero vector perpendicular to both $a$ and $b$ (and thus normal to the plane spanned by $a$ and $b$).
@@ -44,23 +38,19 @@ $$
 
 Substitute $u = (1, 2, 0)$ into the second row and $v = (0, 1, 3)$ into the third row of the determinant:
 
-$$
-u \times v = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \cr 1 & 2 & 0 \cr 0 & 1 & 3 \end{vmatrix} = \begin{vmatrix} 2 & 0 \cr 1 & 3 \end{vmatrix}\mathbf{i} - \begin{vmatrix} 1 & 0 \cr 0 & 3 \end{vmatrix}\mathbf{j} + \begin{vmatrix} 1 & 2 \cr 0 & 1 \end{vmatrix}\mathbf{k}
-$$
+$$u \times v = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \cr 1 & 2 & 0 \cr 0 & 1 & 3 \end{vmatrix} = \begin{vmatrix} 2 & 0 \cr 1 & 3 \end{vmatrix}\mathbf{i} - \begin{vmatrix} 1 & 0 \cr 0 & 3 \end{vmatrix}\mathbf{j} + \begin{vmatrix} 1 & 2 \cr 0 & 1 \end{vmatrix}\mathbf{k}$$
 
-$$
-= (2 \cdot 3 - 0 \cdot 1)\mathbf{i} - (1 \cdot 3 - 0 \cdot 0)\mathbf{j} + (1 \cdot 1 - 2 \cdot 0)\mathbf{k}
-$$
+Evaluating the $2 \times 2$ determinants gives:
 
-$$
-= 6\mathbf{i} - 3\mathbf{j} + 1\mathbf{k} = (6, -3, 1).
-$$
+$$u \times v = (2 \cdot 3 - 0 \cdot 1)\mathbf{i} - (1 \cdot 3 - 0 \cdot 0)\mathbf{j} + (1 \cdot 1 - 2 \cdot 0)\mathbf{k}$$
+
+Simplifying the components gives:
+
+$$u \times v = 6\mathbf{i} - 3\mathbf{j} + 1\mathbf{k} = (6, -3, 1).$$
 
 Therefore:
 
-$$
-\boxed{u \times v = (6, -3, 1)}
-$$
+$$\boxed{u \times v = (6, -3, 1)}$$
 
 ---
 
@@ -68,23 +58,17 @@ $$
 
 First confirm that $u \times v = (6, -3, 1)$ is a nonzero vector by computing its length:
 
-$$
-\|u \times v\| = \sqrt{6^2 + (-3)^2 + 1^2} = \sqrt{36 + 9 + 1} = \sqrt{46} \neq 0.
-$$
+$$\Vert{}u \times v\Vert{} = \sqrt{6^2 + (-3)^2 + 1^2} = \sqrt{36 + 9 + 1} = \sqrt{46} \neq 0.$$
 
 Now apply the orthogonality criterion ($x \perp y \iff x \cdot y = 0$) to test $u \times v$ against both $u$ and $v$:
 
 **1. Dot product with $u = (1, 2, 0)$:**
 
-$$
-(u \times v) \cdot u = (6, -3, 1) \cdot (1, 2, 0) = 6 \cdot 1 + (-3) \cdot 2 + 1 \cdot 0 = 6 - 6 + 0 = 0. \quad \checkmark
-$$
+$$(u \times v) \cdot u = (6, -3, 1) \cdot (1, 2, 0) = 6 \cdot 1 + (-3) \cdot 2 + 1 \cdot 0 = 6 - 6 + 0 = 0. \quad \checkmark$$
 
 **2. Dot product with $v = (0, 1, 3)$:**
 
-$$
-(u \times v) \cdot v = (6, -3, 1) \cdot (0, 1, 3) = 6 \cdot 0 + (-3) \cdot 1 + 1 \cdot 3 = 0 - 3 + 3 = 0. \quad \checkmark
-$$
+$$(u \times v) \cdot v = (6, -3, 1) \cdot (0, 1, 3) = 6 \cdot 0 + (-3) \cdot 1 + 1 \cdot 3 = 0 - 3 + 3 = 0. \quad \checkmark$$
 
 Since both dot products equal $0$ and all three vectors are nonzero, $u \times v$ is confirmed to be perpendicular to both $u$ and $v$.
 
@@ -94,23 +78,19 @@ Since both dot products equal $0$ and all three vectors are nonzero, $u \times v
 
 Place $v = (0, 1, 3)$ in the second row and $u = (1, 2, 0)$ in the third row of the determinant:
 
-$$
-v \times u = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \cr 0 & 1 & 3 \cr 1 & 2 & 0 \end{vmatrix} = \begin{vmatrix} 1 & 3 \cr 2 & 0 \end{vmatrix}\mathbf{i} - \begin{vmatrix} 0 & 3 \cr 1 & 0 \end{vmatrix}\mathbf{j} + \begin{vmatrix} 0 & 1 \cr 1 & 2 \end{vmatrix}\mathbf{k}
-$$
+$$v \times u = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \cr 0 & 1 & 3 \cr 1 & 2 & 0 \end{vmatrix} = \begin{vmatrix} 1 & 3 \cr 2 & 0 \end{vmatrix}\mathbf{i} - \begin{vmatrix} 0 & 3 \cr 1 & 0 \end{vmatrix}\mathbf{j} + \begin{vmatrix} 0 & 1 \cr 1 & 2 \end{vmatrix}\mathbf{k}$$
 
-$$
-= (1 \cdot 0 - 3 \cdot 2)\mathbf{i} - (0 \cdot 0 - 3 \cdot 1)\mathbf{j} + (0 \cdot 2 - 1 \cdot 1)\mathbf{k}
-$$
+Evaluating the $2 \times 2$ determinants gives:
 
-$$
-= -6\mathbf{i} + 3\mathbf{j} - 1\mathbf{k} = (-6, 3, -1).
-$$
+$$v \times u = (1 \cdot 0 - 3 \cdot 2)\mathbf{i} - (0 \cdot 0 - 3 \cdot 1)\mathbf{j} + (0 \cdot 2 - 1 \cdot 1)\mathbf{k}$$
+
+Simplifying the components gives:
+
+$$v \times u = -6\mathbf{i} + 3\mathbf{j} - 1\mathbf{k} = (-6, 3, -1).$$
 
 Therefore:
 
-$$
-\boxed{v \times u = (-6, 3, -1)}
-$$
+$$\boxed{v \times u = (-6, 3, -1)}$$
 
 ---
 
@@ -119,18 +99,14 @@ $$
 **1. Algebraic relation (anticommutativity):**
 Comparing components directly shows that $v \times u$ is the exact additive inverse of $u \times v$:
 
-$$
-v \times u = (-6, 3, -1) = -1 \cdot (6, -3, 1) = -(u \times v).
-$$
+$$v \times u = (-6, 3, -1) = -1 \cdot (6, -3, 1) = -(u \times v).$$
 
 This reflects the determinant property that interchanging two rows multiplies the determinant by $-1$.
 
 **2. Equal lengths (magnitudes):**
 Both vectors have the exact same Euclidean length:
 
-$$
-\|v \times u\| = \sqrt{(-6)^2 + 3^2 + (-1)^2} = \sqrt{36 + 9 + 1} = \sqrt{46} = \|u \times v\|.
-$$
+$$\Vert{}v \times u\Vert{} = \sqrt{(-6)^2 + 3^2 + (-1)^2} = \sqrt{36 + 9 + 1} = \sqrt{46} = \Vert{}u \times v\Vert{}.$$
 
 Geometrically, this shared length $\sqrt{46}$ equals the area of the parallelogram spanned by $u$ and $v$, which does not depend on the order of the two vectors.
 
@@ -151,13 +127,8 @@ Because $v \times u = -(u \times v)$, both vectors lie along the **exact same li
 
 ---
 
-## Final Answer
+## Final answer
 
-$$
-\boxed{
-u \times v = (6, -3, 1), \qquad
-v \times u = (-6, 3, -1) = -(u \times v)
-}
-$$
+$$\boxed{ u \times v = (6, -3, 1), \qquad v \times u = (-6, 3, -1) = -(u \times v) }$$
 
 Both dot products $(u \times v) \cdot u = 0$ and $(u \times v) \cdot v = 0$ confirm perpendicularity. Reversing the order of the arguments preserves the vector's length ($\sqrt{46}$) and supporting normal line, but reverses its orientation ($v \times u = -(u \times v)$) by the right-hand rule.
