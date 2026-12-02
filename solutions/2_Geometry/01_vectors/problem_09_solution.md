@@ -30,12 +30,9 @@ a \times b =
 a_1 & a_2 & a_3\\
 b_1 & b_2 & b_3
 \end{vmatrix}
-=
-\begin{vmatrix} a_2 & a_3 \\ b_2 & b_3 \end{vmatrix}\mathbf{i}
--
-\begin{vmatrix} a_1 & a_3 \\ b_1 & b_3 \end{vmatrix}\mathbf{j}
-+
-\begin{vmatrix} a_1 & a_2 \\ b_1 & b_2 \end{vmatrix}\mathbf{k},
+= \begin{vmatrix} a_2 & a_3 \\ b_2 & b_3 \end{vmatrix}\mathbf{i}
+- \begin{vmatrix} a_1 & a_3 \\ b_1 & b_3 \end{vmatrix}\mathbf{j}
++ \begin{vmatrix} a_1 & a_2 \\ b_1 & b_2 \end{vmatrix}\mathbf{k},
 $$
 
 which expands in component form to:
@@ -63,12 +60,9 @@ u \times v &=
 1 & 2 & 0\\
 0 & 1 & 3
 \end{vmatrix}\\[6pt]
-&=
-\begin{vmatrix} 2 & 0 \\ 1 & 3 \end{vmatrix}\mathbf{i}
--
-\begin{vmatrix} 1 & 0 \\ 0 & 3 \end{vmatrix}\mathbf{j}
-+
-\begin{vmatrix} 1 & 2 \\ 0 & 1 \end{vmatrix}\mathbf{k}\\[6pt]
+&= \begin{vmatrix} 2 & 0 \\ 1 & 3 \end{vmatrix}\mathbf{i}
+- \begin{vmatrix} 1 & 0 \\ 0 & 3 \end{vmatrix}\mathbf{j}
++ \begin{vmatrix} 1 & 2 \\ 0 & 1 \end{vmatrix}\mathbf{k}\\[6pt]
 &= (2 \cdot 3 - 0 \cdot 1)\mathbf{i} - (1 \cdot 3 - 0 \cdot 0)\mathbf{j} + (1 \cdot 1 - 2 \cdot 0)\mathbf{k}\\[6pt]
 &= 6\mathbf{i} - 3\mathbf{j} + 1\mathbf{k}\\[6pt]
 &= (6, -3, 1).
@@ -131,12 +125,9 @@ v \times u &=
 0 & 1 & 3\\
 1 & 2 & 0
 \end{vmatrix}\\[6pt]
-&=
-\begin{vmatrix} 1 & 3 \\ 2 & 0 \end{vmatrix}\mathbf{i}
--
-\begin{vmatrix} 0 & 3 \\ 1 & 0 \end{vmatrix}\mathbf{j}
-+
-\begin{vmatrix} 0 & 1 \\ 1 & 2 \end{vmatrix}\mathbf{k}\\[6pt]
+&= \begin{vmatrix} 1 & 3 \\ 2 & 0 \end{vmatrix}\mathbf{i}
+- \begin{vmatrix} 0 & 3 \\ 1 & 0 \end{vmatrix}\mathbf{j}
++ \begin{vmatrix} 0 & 1 \\ 1 & 2 \end{vmatrix}\mathbf{k}\\[6pt]
 &= (1 \cdot 0 - 3 \cdot 2)\mathbf{i} - (0 \cdot 0 - 3 \cdot 1)\mathbf{j} + (0 \cdot 2 - 1 \cdot 1)\mathbf{k}\\[6pt]
 &= -6\mathbf{i} + 3\mathbf{j} - 1\mathbf{k}\\[6pt]
 &= (-6, 3, -1).
