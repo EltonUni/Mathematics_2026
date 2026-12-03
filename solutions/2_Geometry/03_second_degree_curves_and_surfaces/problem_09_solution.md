@@ -382,9 +382,9 @@ Therefore, no real cross-section exists beyond $z=4$ or below $z=-4$.
 | $z$-semiaxis | $4$ |
 | Cross-section $z=0$ | $\frac{x^2}{9}+\frac{y^2}{4}=1$ |
 | Cross-section $z=c_0$ | $\frac{x^2}{9}+\frac{y^2}{4}=1-\frac{c_0^2}{16}$ |
-| Cross-section for $|c_0|<4$ | Ellipse |
-| Cross-section for $|c_0|=4$ | Single point |
-| Cross-section for $|c_0|>4$ | No real points |
+| Cross-section for $\lvert c_0\rvert<4$ | Ellipse |
+| Cross-section for $\lvert c_0\rvert=4$ | Single point |
+| Cross-section for $\lvert c_0\rvert>4$ | No real points |
 
 ## Final Answer
 
