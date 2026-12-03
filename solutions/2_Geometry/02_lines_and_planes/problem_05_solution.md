@@ -30,17 +30,17 @@ If they intersect, give the intersection point. If not, determine whether they a
 
 ## Step 1: Mechanism — Relative Position of Two Lines in $\mathbb{R}^3$
 
-Let $L_1: X = P_1 + t\,v_1$ and $L_2: X = P_2 + s\,v_2$ be two lines in three-dimensional space $\mathbb{R}^3$, using **distinct** parameters $t, s \in \mathbb{R}$ so that each line can be traversed independently. Comparing their direction vectors $v_1, v_2$ and testing for common points yields four mutually exclusive cases:
+Let $L_1: X = P_1 + t v_1$ and $L_2: X = P_2 + s v_2$ be two lines in three-dimensional space $\mathbb{R}^3$, where $t, s \in \mathbb{R}$ are distinct parameters so that each line can be traversed independently. Comparing their direction vectors $v_1$ and $v_2$ and testing for common points yields four mutually exclusive cases:
 
-**1. Parallel direction vectors ($v_2 = k\,v_1$ for some $k \neq 0$, equivalently $v_1 \times v_2 = \mathbf{0}$):**
+**1. Parallel direction vectors:** If $v_2 = k v_1$ for some scalar $k \neq 0$, which is equivalent to $v_1 \times v_2 = \mathbf{0}$, there are two subcases:
 
-- **Coincident (identical lines):** $P_2 \in L_1$ (equivalently, $\overrightarrow{P_1 P_2}$ is also parallel to $v_1$); infinitely many intersection points.
-- **Distinct parallel lines:** $P_2 \notin L_1$; no intersection points, and both lines lie in a single plane.
+- **Coincident lines:** $P_2 \in L_1$, meaning $\overrightarrow{P_1 P_2}$ is also parallel to $v_1$; the lines are identical and share infinitely many points.
+- **Distinct parallel lines:** $P_2 \notin L_1$; the lines have no intersection points and lie in a single plane.
 
-**2. Non-parallel direction vectors ($v_2 \neq k\,v_1$ for all $k \in \mathbb{R}$, equivalently $v_1 \times v_2 \neq \mathbf{0}$):**
+**2. Non-parallel direction vectors:** If $v_2 \neq k v_1$ for all $k \in \mathbb{R}$, which is equivalent to $v_1 \times v_2 \neq \mathbf{0}$, there are two subcases:
 
-- **Intersecting lines:** The vector equation $P_1 + t\,v_1 = P_2 + s\,v_2$ has a unique solution $(t, s)$; the lines meet at exactly one point and are coplanar.
-- **Skew lines:** The vector equation $P_1 + t\,v_1 = P_2 + s\,v_2$ has no solution (inconsistent system); the lines neither intersect nor are parallel, and they do not lie in any common plane.
+- **Intersecting lines:** The vector equation $P_1 + t v_1 = P_2 + s v_2$ has a unique solution pair $t$ and $s$; the lines meet at exactly one point and are coplanar.
+- **Skew lines:** The vector equation $P_1 + t v_1 = P_2 + s v_2$ has no solution; the lines neither intersect nor are parallel, and they do not lie in any common plane.
 
 ---
 
@@ -58,7 +58,7 @@ $$
 
 **Test whether $v_1$ and $v_2$ are parallel:**
 
-Suppose there existed a scalar $k \in \mathbb{R}$ such that $v_2 = k\,v_1$, i.e., $(0, 1, -1) = (k, 2k, k)$. Comparing the first two components gives:
+Suppose there existed a scalar $k \in \mathbb{R}$ such that $v_2 = k v_1$, so $(0, 1, -1) = (k, 2k, k)$. Comparing the first two components gives:
 
 $$
 k = 0 \quad \text{and} \quad 2k = 1 \implies k = \frac{1}{2},
@@ -70,7 +70,7 @@ $$
 v_1 \times v_2 = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \cr 1 & 2 & 1 \cr 0 & 1 & -1 \end{vmatrix} = (-2 - 1)\mathbf{i} - (-1 - 0)\mathbf{j} + (1 - 0)\mathbf{k} = (-3, 1, 1) \neq (0, 0, 0).
 $$
 
-Thus $v_1$ and $v_2$ are **not parallel**, which immediately rules out both coincident and parallel lines. The two lines must either **intersect at a single point** or be **skew**.
+Thus $v_1$ and $v_2$ are not parallel, which immediately rules out both coincident and parallel lines. The two lines must either intersect at a single point or be skew.
 
 ---
 
@@ -82,13 +82,13 @@ $$
 L_1: \begin{cases} x = 1 + t,\cr y = 1 + 2t,\cr z = t, \end{cases} \qquad L_2: \begin{cases} x = 2,\cr y = s,\cr z = 1 - s. \end{cases}
 $$
 
-Set the corresponding coordinates equal to test whether a pair $(t, s) \in \mathbb{R}^2$ produces the same point on both lines:
+Set the corresponding coordinates equal to test whether real numbers $t$ and $s$ produce the same point on both lines:
 
 $$
 \begin{cases}
-1 + t = 2 & \text{(Equation 1)},\cr
-1 + 2t = s & \text{(Equation 2)},\cr
-t = 1 - s & \text{(Equation 3)}.
+1 + t = 2 & \text{Equation 1},\cr
+1 + 2t = s & \text{Equation 2},\cr
+t = 1 - s & \text{Equation 3}.
 \end{cases}
 $$
 
@@ -106,15 +106,15 @@ $$
 s = 1 + 2(1) = 3.
 $$
 
-**2. Substitute $(t, s) = (1, 3)$ into Equation 3 to check consistency:**
+**2. Substitute $t = 1$ and $s = 3$ into Equation 3 to check consistency:**
 
 $$
 \text{Left-hand side: } t = 1, \qquad \text{Right-hand side: } 1 - s = 1 - 3 = -2.
 $$
 
-Since $1 \neq -2$, Equation 3 fails. *(At $t = 1$, $L_1$ is at $(2, 3, 1)$, whereas at $s = 3$, $L_2$ is at $(2, 3, -2)$—matching in $x$ and $y$, but separated by $3$ units in $z$.)*
+Since $1 \neq -2$, Equation 3 fails. Specifically, at $t = 1$, the line $L_1$ passes through $(2, 3, 1)$, whereas at $s = 3$, the line $L_2$ passes through $(2, 3, -2)$—matching in $x$ and $y$, but separated by $3$ units in $z$.
 
-Therefore, the system is **inconsistent** (has no solution), so $L_1$ and $L_2$ **do not intersect**.
+Therefore, the system is inconsistent and has no solution, so $L_1$ and $L_2$ do not intersect.
 
 ---
 
@@ -124,12 +124,13 @@ Therefore, the system is **inconsistent** (has no solution), so $L_1$ and $L_2$ 
 The lines $L_1$ and $L_2$ are **skew**.
 
 **2. Justification:**
-By definition, two lines in $\mathbb{R}^3$ are skew when they **are not parallel** and **do not intersect**:
-- Step 2 established that $v_1 = (1, 2, 1)$ and $v_2 = (0, 1, -1)$ are not scalar multiples ($v_1 \times v_2 = (-3, 1, 1) \neq \mathbf{0}$), so $L_1$ and $L_2$ are not parallel.
-- Step 3 proved that the system $L_1(t) = L_2(s)$ is inconsistent ($1 \neq -2$), so $L_1$ and $L_2$ have no common point.
+By definition, two lines in $\mathbb{R}^3$ are skew when they are not parallel and do not intersect:
 
-**3. Independent geometric verification (non-coplanarity via scalar triple product):**
-Two non-parallel lines in $\mathbb{R}^3$ lie in a common plane (and hence intersect) **if and only if** the vector $\overrightarrow{P_1 P_2} = P_2 - P_1$ connecting their anchor points lies in the plane spanned by $v_1$ and $v_2$, meaning $\overrightarrow{P_1 P_2} \cdot (v_1 \times v_2) = 0$. Computing $\overrightarrow{P_1 P_2}$:
+- Step 2 established that $v_1 = (1, 2, 1)$ and $v_2 = (0, 1, -1)$ are not scalar multiples, since $v_1 \times v_2 = (-3, 1, 1) \neq \mathbf{0}$, so $L_1$ and $L_2$ are not parallel.
+- Step 3 proved that the system $L_1(t) = L_2(s)$ is inconsistent, since $1 \neq -2$, so $L_1$ and $L_2$ have no common point.
+
+**3. Independent geometric verification via the scalar triple product:**
+Two non-parallel lines in $\mathbb{R}^3$ lie in a common plane—and therefore intersect—if and only if the vector $\overrightarrow{P_1 P_2} = P_2 - P_1$ connecting their anchor points lies in the plane spanned by $v_1$ and $v_2$, meaning $\overrightarrow{P_1 P_2} \cdot (v_1 \times v_2) = 0$. Computing $\overrightarrow{P_1 P_2}$ gives:
 
 $$
 \overrightarrow{P_1 P_2} = (2, 0, 1) - (1, 1, 0) = (1, -1, 1).
@@ -141,7 +142,7 @@ $$
 \overrightarrow{P_1 P_2} \cdot (v_1 \times v_2) = (1, -1, 1) \cdot (-3, 1, 1) = 1(-3) + (-1)(1) + 1(1) = -3 - 1 + 1 = -3 \neq 0.
 $$
 
-Because the scalar triple product is nonzero, the vectors $\overrightarrow{P_1 P_2}$, $v_1$, and $v_2$ span a parallelepiped of positive volume $|-3| = 3 > 0$. Thus $L_1$ and $L_2$ do not lie in any common plane, independently confirming that they are **skew**.
+Because the scalar triple product is nonzero, the vectors $\overrightarrow{P_1 P_2}$, $v_1$, and $v_2$ span a parallelepiped of positive volume $\lvert -3 \rvert = 3 > 0$. Thus $L_1$ and $L_2$ do not lie in any common plane, independently confirming that they are skew.
 
 ---
 
@@ -149,10 +150,10 @@ Because the scalar triple product is nonzero, the vectors $\overrightarrow{P_1 P
 
 | Check / Property | Method | Calculation | Conclusion |
 |---|---|---|---|
-| Direction vectors parallel? | Compare $v_1 = (1, 2, 1)$ & $v_2 = (0, 1, -1)$ | $v_1 \times v_2 = (-3, 1, 1) \neq \mathbf{0}$ | **No** (not parallel / not coincident) |
-| Intersection system $L_1(t) = L_2(s)$ | Solve $x, y$, test $z$ | $t = 1,\ s = 3 \implies z: 1 \neq -2$ | **Inconsistent** (no intersection point) |
+| Direction vectors parallel? | Compare $v_1 = (1, 2, 1)$ and $v_2 = (0, 1, -1)$ | $v_1 \times v_2 = (-3, 1, 1) \neq \mathbf{0}$ | **No**, not parallel or coincident |
+| Intersection system $L_1(t) = L_2(s)$ | Solve $x, y$, then test $z$ | $t = 1$ and $s = 3$ give $1 \neq -2$ | **Inconsistent**, no intersection point |
 | Coplanarity check | Scalar triple product $\overrightarrow{P_1 P_2} \cdot (v_1 \times v_2)$ | $(1, -1, 1) \cdot (-3, 1, 1) = -3 \neq 0$ | **Non-coplanar** |
-| Final classification | Non-parallel & non-intersecting | Both criteria satisfied | **Skew lines** |
+| Final classification | Non-parallel and non-intersecting | Both criteria satisfied | **Skew lines** |
 
 ---
 
@@ -162,5 +163,6 @@ $$
 \boxed{\text{The lines } L_1 \text{ and } L_2 \text{ are skew (they neither intersect nor are parallel).}}
 $$
 
-- **Not parallel:** Their direction vectors $v_1 = (1, 2, 1)$ and $v_2 = (0, 1, -1)$ are not scalar multiples of each other ($v_1 \times v_2 = (-3, 1, 1) \neq \mathbf{0}$).
-- **No intersection:** Equating coordinates yields $t = 1$ from $x$ and $s = 3$ from $y$, which contradicts the $z$-equation ($1 \neq 1 - 3 = -2$). Because they are non-parallel and non-intersecting (and non-coplanar, with $\overrightarrow{P_1 P_2} \cdot (v_1 \times v_2) = -3 \neq 0$), $L_1$ and $L_2$ are **skew**.
+- **Not parallel:** Their direction vectors $v_1 = (1, 2, 1)$ and $v_2 = (0, 1, -1)$ are not scalar multiples of each other, as shown by $v_1 \times v_2 = (-3, 1, 1) \neq \mathbf{0}$.
+- **No intersection:** Equating coordinates yields $t = 1$ from $x$ and $s = 3$ from $y$, which contradicts the $z$-equation because $1 \neq 1 - 3 = -2$.
+- **Justification:** Because $L_1$ and $L_2$ are neither parallel nor intersecting—and are non-coplanar, with $\overrightarrow{P_1 P_2} \cdot (v_1 \times v_2) = -3 \neq 0$—they are skew lines.
