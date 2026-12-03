@@ -5,7 +5,11 @@
 Consider the line $L$ and the plane $\Pi$ in $\mathbb{R}^3$:
 
 $$
-L: (x, y, z) = (1, 0, 2) + t(1, 2, -1) \quad (t \in \mathbb{R}), \qquad \Pi: x + y + z = 4.
+L: (x, y, z) = (1, 0, 2) + t(1, 2, -1), \qquad t \in \mathbb{R},
+$$
+
+$$
+\Pi: x + y + z = 4.
 $$
 
 ## Problem statement
@@ -22,10 +26,10 @@ with the plane $x + y + z = 4$. Check the result by substituting it into both de
 
 ## Step 1: Mechanism — Line–Plane Intersection via Parametric Substitution
 
-To find the intersection of a line $L: X(t) = P_0 + t\,v$ ($t \in \mathbb{R}$) and a plane $\Pi: n \cdot X = d$ in $\mathbb{R}^3$:
+To find the intersection of a line $L: X(t) = P_0 + t v$, where $t \in \mathbb{R}$, and a plane $\Pi: n \cdot X = d$ in $\mathbb{R}^3$:
 
-**1. Check the transversality condition ($n \cdot v \neq 0$):**
-If the dot product of the plane's normal vector $n$ and the line's direction vector $v$ is nonzero, the line is not parallel to the plane and must pierce it at **one unique point**.
+**1. Check the transversality condition:**
+If the dot product $n \cdot v$ of the plane's normal vector $n$ and the line's direction vector $v$ is nonzero, the line is not parallel to the plane and must pierce it at one unique point.
 
 **2. Convert $L$ to scalar parametric equations:**
 Write the coordinates $(x, y, z)$ of a general point on $L$ in terms of the single parameter $t$:
@@ -39,7 +43,7 @@ z = z_0 + v_3 t.
 $$
 
 **3. Substitute into $\Pi$ and solve for $t$:**
-Replacing $x, y, z$ in $Ax + By + Cz = d$ yields a single linear equation in $t$. Solving for $t^*$ and substituting $t^*$ back into $X(t)$ gives the unique intersection point $Q = X(t^*)$.
+Replacing $x$, $y$, and $z$ in $Ax + By + Cz = d$ yields a single linear equation in $t$. Solving for the intersection parameter $t^{\ast}$ and substituting $t^{\ast}$ back into $X(t)$ gives the unique intersection point $Q = X(t^{\ast})$.
 
 ---
 
@@ -51,13 +55,13 @@ $$
 P_0 = (1, 0, 2), \qquad v = (1, 2, -1), \qquad n = (1, 1, 1).
 $$
 
-**1. Directional check ($n \cdot v \neq 0$):**
+**1. Directional check:**
 
 $$
 n \cdot v = (1, 1, 1) \cdot (1, 2, -1) = 1(1) + 1(2) + 1(-1) = 1 + 2 - 1 = 2 \neq 0.
 $$
 
-Because $n \cdot v = 2 \neq 0$, the line is not parallel to the plane and intersects it at **exactly one point**.
+Because $n \cdot v = 2 \neq 0$, the line is not parallel to the plane and intersects it at exactly one point.
 
 **2. Scalar parametric equations of $L$:**
 
@@ -101,14 +105,16 @@ $$
 Therefore, the intersection point is:
 
 $$
-\boxed{Q = \left(\frac{3}{2},\ 1,\ \frac{3}{2}\right)} \quad (\text{or } (1.5,\ 1,\ 1.5))
+\boxed{Q = \left(\frac{3}{2},\ 1,\ \frac{3}{2}\right)}
 $$
+
+In decimal form, this is equivalently written as $Q = (1.5, 1, 1.5)$.
 
 ---
 
 ## Step 4: Check the Result in Both Descriptions
 
-### 1. Check in the plane description ($\Pi: x + y + z = 4$)
+### 1. Check in the plane description $\Pi: x + y + z = 4$
 
 Substitute $x = \frac{3}{2}$, $y = 1$, and $z = \frac{3}{2}$ into the left-hand side of the plane equation:
 
@@ -118,7 +124,7 @@ $$
 
 The right-hand side is $4$, confirming that $Q$ lies on the plane $\Pi$.
 
-### 2. Check in the line description ($L: (x, y, z) = (1, 0, 2) + t(1, 2, -1)$)
+### 2. Check in the line description $L: (x, y, z) = (1, 0, 2) + t(1, 2, -1)$
 
 Equate $(1 + t,\ 2t,\ 2 - t)$ to $Q = \left(\frac{3}{2},\ 1,\ \frac{3}{2}\right)$ and verify that a single parameter value $t$ satisfies all three coordinates simultaneously:
 
@@ -144,7 +150,7 @@ Since $Q$ satisfies both equations simultaneously, it is verified as the unique 
 | Intersection parameter $t$ | $(1 + t) + 2t + (2 - t) = 4$ | $3 + 2t = 4 \implies 2t = 1$ | $t = \frac{1}{2}$ |
 | Intersection point $Q$ | $(1, 0, 2) + \frac{1}{2}(1, 2, -1)$ | $\left(1 + \frac{1}{2},\ 1,\ 2 - \frac{1}{2}\right)$ | $Q = \left(\frac{3}{2},\ 1,\ \frac{3}{2}\right)$ |
 | Check in plane $\Pi$ | $x + y + z = 4$ | $\frac{3}{2} + 1 + \frac{3}{2} = 4$ | Satisfied ✓ |
-| Check in line $L$ | Solve $P_0 + t\,v = Q$ | $t = \frac{1}{2}$ in all 3 coordinates | Satisfied ✓ |
+| Check in line $L$ | Solve $P_0 + t v = Q$ | $t = \frac{1}{2}$ in all 3 coordinates | Satisfied ✓ |
 
 ---
 
