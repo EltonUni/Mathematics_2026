@@ -16,15 +16,15 @@ Find the equation of the line through $A = (1, 2)$ and $B = (4, -1)$ in parametr
 
 ## Step 1: Mechanism — Vector Representations of a Line in $\mathbb{R}^2$
 
-A line $L$ in the plane $\mathbb{R}^2$ passing through two distinct points $A = (x_1, y_1)$ and $B = (x_2, y_2)$ can be described both **parametrically** (using a point and a direction) and in **general Cartesian form** (using a point and a normal vector):
+A line $L$ in the plane $\mathbb{R}^2$ passing through two distinct points $A = (x_1, y_1)$ and $B = (x_2, y_2)$ can be described both parametrically (using a point and a direction) and in general Cartesian form (using a point and a normal vector):
 
-**1. Direction vector ($v$):** The displacement vector from $A$ to $B$ points along the line:
+**1. Direction vector:** The displacement vector from $A$ to $B$ points along the line:
 
 $$
 v = \overrightarrow{AB} = B - A = (x_2 - x_1,\ y_2 - y_1).
 $$
 
-Any nonzero scalar multiple $k\,v$ ($k \neq 0$) points along the same line and is also a valid direction vector.
+Any nonzero scalar multiple $k v$ ($k \neq 0$) points along the same line and is also a valid direction vector.
 
 **2. Parametric form:** Starting at anchor point $A = (x_1, y_1)$ and moving along direction $v = (v_1, v_2)$ by a real parameter $t \in \mathbb{R}$ traces out every point $(x, y) \in L$:
 
@@ -38,7 +38,7 @@ $$
 x = x_1 + v_1 t, \qquad y = y_1 + v_2 t, \qquad t \in \mathbb{R}.
 $$
 
-**3. Normal vector ($n$) and general form:** In $\mathbb{R}^2$, rotating a direction vector $v = (v_1, v_2)$ by $90^\circ$ yields a perpendicular (**normal**) vector $n = (-v_2, v_1)$ or $n = (v_2, -v_1)$, satisfying $n \cdot v = 0$. A point $P = (x, y)$ lies on $L$ if and only if $\overrightarrow{AP} \perp n$:
+**3. Normal vector and general form:** In $\mathbb{R}^2$, rotating a direction vector $v = (v_1, v_2)$ by $90^\circ$ yields a perpendicular (normal) vector $n = (-v_2, v_1)$ or $n = (v_2, -v_1)$, satisfying $n \cdot v = 0$. A point $P = (x, y)$ lies on $L$ if and only if $\overrightarrow{AP} \perp n$:
 
 $$
 n \cdot \overrightarrow{AP} = 0 \iff a(x - x_1) + b(y - y_1) = 0 \iff ax + by + c = 0.
@@ -54,7 +54,7 @@ $$
 v = \overrightarrow{AB} = B - A = (4 - 1,\ -1 - 2) = (3, -3).
 $$
 
-Since $v = (3, -3) \neq (0, 0)$, the two points are distinct and uniquely determine a line. Scaling $v$ by $\frac{1}{3}$ also gives the simplified direction vector $v_0 = (1, -1)$.
+Since $\lVert v \rVert = \sqrt{3^2 + (-3)^2} = \sqrt{18} = 3\sqrt{2} \neq 0$, the two points are distinct and uniquely determine a line. Scaling $v$ by $\frac{1}{3}$ also gives the simplified direction vector $v_0 = (1, -1)$.
 
 Therefore, a direction vector of the line is:
 
@@ -84,13 +84,13 @@ y = 2 - 3t,
 \qquad t \in \mathbb{R}.
 $$
 
-*(Equivalently, using the simplified direction vector $v_0 = (1, -1)$ with parameter $s \in \mathbb{R}$ gives $(x, y) = (1, 2) + s(1, -1)$.)*
+Equivalently, using the simplified direction vector $v_0 = (1, -1)$ with parameter $s \in \mathbb{R}$ gives $(x, y) = (1, 2) + s(1, -1)$.
 
 ---
 
 ## Step 4: Identify an Example of a Normal Vector
 
-To find a nonzero vector $n = (a, b)$ perpendicular to the direction vector $v = (3, -3)$, we require $n \cdot v = 0$:
+To find a nonzero vector $n = (a, b)$ perpendicular to the direction vector $v = (3, -3)$, require $n \cdot v = 0$:
 
 $$
 3a - 3b = 0 \iff a = b.
@@ -177,8 +177,8 @@ Both points satisfy both descriptions of the line.
 
 | Item | Formula / Method | Result | Verification |
 |---|---|---|---|
-| Direction vector $v$ | $B - A$ | $(3, -3)$ (or $(1, -1)$) | $v \neq (0, 0)$ |
-| Parametric form | $A + t\,v$ ($t \in \mathbb{R}$) | $(x, y) = (1, 2) + t(3, -3)$ | $t = 0 \to A$, $t = 1 \to B$ ✓ |
+| Direction vector $v$ | $B - A$ | $(3, -3)$ (or $(1, -1)$) | $\lVert v \rVert = 3\sqrt{2} \neq 0$ |
+| Parametric form | $A + t v$ ($t \in \mathbb{R}$) | $(x, y) = (1, 2) + t(3, -3)$ | $t = 0 \to A$, $t = 1 \to B$ ✓ |
 | Normal vector $n$ | $n \cdot v = 0$ | $(1, 1)$ | $(1, 1) \cdot (3, -3) = 0$ ✓ |
 | General form | $n \cdot (P - A) = 0$ | $x + y - 3 = 0$ | $A: 1+2-3=0$ ✓; $B: 4-1-3=0$ ✓ |
 
