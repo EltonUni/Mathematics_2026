@@ -12,11 +12,7 @@ $$
 
 For the given vectors $a = (1, 2, 1)$, $b = (2, 4, 2)$, and $c = (2, 0, 3)$:
 
-1. Compute the normalized dot product (cosine of the angle)
-   $$
-   \cos\theta_{uv} = \frac{u \cdot v}{\|u\|\,\|v\|}
-   $$
-   for each of the three pairs of vectors: $(a, b)$, $(a, c)$, and $(b, c)$.
+1. Compute the normalized dot product (cosine of the angle) $\cos\theta_{uv} = \frac{u \cdot v}{\|u\|\,\|v\|}$ for each of the three pairs of vectors: $(a, b)$, $(a, c)$, and $(b, c)$.
 2. Order the three pairs by **increasing angle** between the vectors, stating both exact and approximate angle values.
 3. Explain algebraically and geometrically why the expression equals $1$ for $a$ and $b$ even though the two vectors have different lengths (and why $(a, c)$ and $(b, c)$ yield the exact same angle).
 
@@ -31,6 +27,7 @@ $$
 $$
 
 **Key properties for comparing directions:**
+
 1. **Scale invariance (unit-vector dot product):** Dividing each vector by its own Euclidean norm strips away length, leaving the dot product of the unit direction vectors $e_u = \frac{u}{\|u\|}$ and $e_v = \frac{v}{\|v\|}$.
 2. **Monotonicity of $\cos\theta$ on $[0^\circ, 180^\circ]$:** On the interval $[0^\circ, 180^\circ]$, $\cos\theta$ is a **strictly decreasing** function of $\theta$:
    - $\cos\theta = 1 \iff \theta = 0^\circ$ (identical direction and orientation),
@@ -45,11 +42,15 @@ $$
 Before evaluating the three pairs, compute the Euclidean norm $\|v\| = \sqrt{v_1^2 + v_2^2 + v_3^2}$ of each vector once:
 
 $$
-\begin{aligned}
-\|a\| &= \sqrt{1^2 + 2^2 + 1^2} = \sqrt{1 + 4 + 1} = \sqrt{6},\\[4pt]
-\|b\| &= \sqrt{2^2 + 4^2 + 2^2} = \sqrt{4 + 16 + 4} = \sqrt{24} = \sqrt{4 \cdot 6} = 2\sqrt{6},\\[4pt]
-\|c\| &= \sqrt{2^2 + 0^2 + 3^2} = \sqrt{4 + 0 + 9} = \sqrt{13}.
-\end{aligned}
+\|a\| = \sqrt{1^2 + 2^2 + 1^2} = \sqrt{1 + 4 + 1} = \sqrt{6},
+$$
+
+$$
+\|b\| = \sqrt{2^2 + 4^2 + 2^2} = \sqrt{4 + 16 + 4} = \sqrt{24} = \sqrt{4 \cdot 6} = 2\sqrt{6},
+$$
+
+$$
+\|c\| = \sqrt{2^2 + 0^2 + 3^2} = \sqrt{4 + 0 + 9} = \sqrt{13}.
 $$
 
 Notice immediately that $\|b\| = 2\sqrt{6} = 2\|a\|$, reflecting the fact that $b = 2a$.
@@ -61,48 +62,64 @@ Notice immediately that $\|b\| = 2\sqrt{6} = 2\|a\|$, reflecting the fact that $
 There are $\binom{3}{2} = 3$ unordered pairs of distinct vectors: $(a, b)$, $(a, c)$, and $(b, c)$.
 
 ### 1. Pair $(a, b)$: $a = (1, 2, 1)$ and $b = (2, 4, 2)$
-- **Dot product:**
-  $$
-  a \cdot b = 1 \cdot 2 + 2 \cdot 4 + 1 \cdot 2 = 2 + 8 + 2 = 12.
-  $$
-- **Product of lengths:**
-  $$
-  \|a\|\,\|b\| = \sqrt{6} \cdot 2\sqrt{6} = 2 \cdot 6 = 12.
-  $$
-- **Cosine and angle:**
-  $$
-  \cos\theta_{ab} = \frac{a \cdot b}{\|a\|\,\|b\|} = \frac{12}{12} = 1 \implies \theta_{ab} = \arccos(1) = 0^\circ \quad (0\text{ rad}).
-  $$
+
+**Dot product:**
+
+$$
+a \cdot b = 1 \cdot 2 + 2 \cdot 4 + 1 \cdot 2 = 2 + 8 + 2 = 12.
+$$
+
+**Product of lengths:**
+
+$$
+\|a\|\,\|b\| = \sqrt{6} \cdot 2\sqrt{6} = 2 \cdot 6 = 12.
+$$
+
+**Cosine and angle:**
+
+$$
+\cos\theta_{ab} = \frac{a \cdot b}{\|a\|\,\|b\|} = \frac{12}{12} = 1 \implies \theta_{ab} = \arccos(1) = 0^\circ \quad (0\text{ rad}).
+$$
 
 ### 2. Pair $(a, c)$: $a = (1, 2, 1)$ and $c = (2, 0, 3)$
-- **Dot product:**
-  $$
-  a \cdot c = 1 \cdot 2 + 2 \cdot 0 + 1 \cdot 3 = 2 + 0 + 3 = 5.
-  $$
-- **Product of lengths:**
-  $$
-  \|a\|\,\|c\| = \sqrt{6} \cdot \sqrt{13} = \sqrt{78}.
-  $$
-- **Cosine and angle:**
-  $$
-  \cos\theta_{ac} = \frac{a \cdot c}{\|a\|\,\|c\|} = \frac{5}{\sqrt{78}} = \frac{5\sqrt{78}}{78} \approx 0.5661
-  \implies \theta_{ac} = \arccos\!\left(\frac{5}{\sqrt{78}}\right) \approx 0.9690\text{ rad} \approx 55.52^\circ.
-  $$
+
+**Dot product:**
+
+$$
+a \cdot c = 1 \cdot 2 + 2 \cdot 0 + 1 \cdot 3 = 2 + 0 + 3 = 5.
+$$
+
+**Product of lengths:**
+
+$$
+\|a\|\,\|c\| = \sqrt{6} \cdot \sqrt{13} = \sqrt{78}.
+$$
+
+**Cosine and angle:**
+
+$$
+\cos\theta_{ac} = \frac{a \cdot c}{\|a\|\,\|c\|} = \frac{5}{\sqrt{78}} = \frac{5\sqrt{78}}{78} \approx 0.5661 \implies \theta_{ac} = \arccos\!\left(\frac{5}{\sqrt{78}}\right) \approx 0.9690\text{ rad} \approx 55.52^\circ.
+$$
 
 ### 3. Pair $(b, c)$: $b = (2, 4, 2)$ and $c = (2, 0, 3)$
-- **Dot product:**
-  $$
-  b \cdot c = 2 \cdot 2 + 4 \cdot 0 + 2 \cdot 3 = 4 + 0 + 6 = 10.
-  $$
-- **Product of lengths:**
-  $$
-  \|b\|\,\|c\| = 2\sqrt{6} \cdot \sqrt{13} = 2\sqrt{78}.
-  $$
-- **Cosine and angle:**
-  $$
-  \cos\theta_{bc} = \frac{b \cdot c}{\|b\|\,\|c\|} = \frac{10}{2\sqrt{78}} = \frac{5}{\sqrt{78}} = \frac{5\sqrt{78}}{78} \approx 0.5661
-  \implies \theta_{bc} = \arccos\!\left(\frac{5}{\sqrt{78}}\right) \approx 0.9690\text{ rad} \approx 55.52^\circ.
-  $$
+
+**Dot product:**
+
+$$
+b \cdot c = 2 \cdot 2 + 4 \cdot 0 + 2 \cdot 3 = 4 + 0 + 6 = 10.
+$$
+
+**Product of lengths:**
+
+$$
+\|b\|\,\|c\| = 2\sqrt{6} \cdot \sqrt{13} = 2\sqrt{78}.
+$$
+
+**Cosine and angle:**
+
+$$
+\cos\theta_{bc} = \frac{b \cdot c}{\|b\|\,\|c\|} = \frac{10}{2\sqrt{78}} = \frac{5}{\sqrt{78}} = \frac{5\sqrt{78}}{78} \approx 0.5661 \implies \theta_{bc} = \arccos\!\left(\frac{5}{\sqrt{78}}\right) \approx 0.9690\text{ rad} \approx 55.52^\circ.
+$$
 
 ---
 
@@ -127,26 +144,26 @@ $$
 
 ## Step 5: Why $\frac{a \cdot b}{\|a\|\,\|b\|} = 1$ Despite Different Lengths
 
-1. **Positive scalar proportionality ($b = 2a$):**
-   Comparing components shows that $b = (2, 4, 2) = 2(1, 2, 1) = 2a$. Since the scalar factor $k = 2$ is **strictly positive**, $b$ stretches $a$ to twice its length ($\|b\| = 2\sqrt{6}$ vs. $\|a\| = \sqrt{6}$) without changing its direction or reversing its orientation.
+**1. Positive scalar proportionality ($b = 2a$):**
+Comparing components shows that $b = (2, 4, 2) = 2(1, 2, 1) = 2a$. Since the scalar factor $k = 2$ is **strictly positive**, $b$ stretches $a$ to twice its length ($\|b\| = 2\sqrt{6}$ vs. $\|a\| = \sqrt{6}$) without changing its direction or reversing its orientation.
 
-2. **Algebraic cancellation of length:**
-   In the normalized ratio $\frac{a \cdot b}{\|a\|\,\|b\|}$, any positive scaling factor $k > 0$ cancels out identically between the numerator and the denominator:
+**2. Algebraic cancellation of length:**
+In the normalized ratio $\frac{a \cdot b}{\|a\|\,\|b\|}$, any positive scaling factor $k > 0$ cancels out identically between the numerator and the denominator:
 
-   $$
-   \frac{a \cdot (ka)}{\|a\|\,\|ka\|} = \frac{k(a \cdot a)}{\|a\| \cdot k\|a\|} = \frac{k\|a\|^2}{k\|a\|^2} = 1.
-   $$
+$$
+\frac{a \cdot (ka)}{\|a\|\,\|ka\|} = \frac{k(a \cdot a)}{\|a\| \cdot k\|a\|} = \frac{k\|a\|^2}{k\|a\|^2} = 1.
+$$
 
-   Equivalently, normalizing $a$ and $b$ produces the **exact same unit vector**:
+Equivalently, normalizing $a$ and $b$ produces the **exact same unit vector**:
 
-   $$
-   e_a = \frac{a}{\|a\|} = \left(\frac{1}{\sqrt{6}},\ \frac{2}{\sqrt{6}},\ \frac{1}{\sqrt{6}}\right) = \frac{2a}{2\|a\|} = \frac{b}{\|b\|} = e_b,
-   $$
+$$
+e_a = \frac{a}{\|a\|} = \left(\frac{1}{\sqrt{6}},\ \frac{2}{\sqrt{6}},\ \frac{1}{\sqrt{6}}\right) = \frac{2a}{2\|a\|} = \frac{b}{\|b\|} = e_b,
+$$
 
-   so $\frac{a \cdot b}{\|a\|\,\|b\|} = e_a \cdot e_b = e_a \cdot e_a = \|e_a\|^2 = 1$.
+so $\frac{a \cdot b}{\|a\|\,\|b\|} = e_a \cdot e_b = e_a \cdot e_a = \|e_a\|^2 = 1$.
 
-3. **Geometric takeaway (direction vs. length):**
-   Because $a$ and $b$ lie along the exact same ray starting from the origin, the angle between them is $\theta_{ab} = 0^\circ$, so $\cos\theta_{ab} = \cos(0^\circ) = 1$. For the exact same reason, replacing $a$ by $b = 2a$ when comparing against $c$ does not change the angle at all, explaining why $\theta_{bc} = \theta_{ac}$.
+**3. Geometric takeaway (direction vs. length):**
+Because $a$ and $b$ lie along the exact same ray starting from the origin, the angle between them is $\theta_{ab} = 0^\circ$, so $\cos\theta_{ab} = \cos(0^\circ) = 1$. For the exact same reason, replacing $a$ by $b = 2a$ when comparing against $c$ does not change the angle at all, explaining why $\theta_{bc} = \theta_{ac}$.
 
 ---
 
@@ -160,7 +177,7 @@ $$
 
 ---
 
-## Final Answer
+## Final answer
 
 $$
 \boxed{
