@@ -165,7 +165,7 @@ Because $\overrightarrow{PQ}$ is orthogonal to two linearly independent vectors 
 |---|---|---|---|
 | Normal line $L$ through $P$ | $P + t n$, $t \in \mathbb{R}$ | $(3, 0, 0) + t(1, 2, 2)$ | $(3 + t,\ 2t,\ 2t)$ |
 | Closest point $Q$ on $\Pi$ | Intersect $L$ with $x + 2y + 2z = 4$ | $3 + 9t = 4 \implies t = \frac{1}{9}$ | $Q = \left(\frac{28}{9},\ \frac{2}{9},\ \frac{2}{9}\right)$ |
-| Shortest distance $d(P, \Pi)$ | $\lVert \overrightarrow{PQ} \rVert$ and $\frac{|n \cdot P - 4|}{\lVert n \rVert}$ | $\sqrt{\frac{1 + 4 + 4}{81}} = \frac{|-1|}{3}$ | $\frac{1}{3}$ |
+| Shortest distance $d(P, \Pi)$ | $\lVert \overrightarrow{PQ} \rVert$ and $\frac{\lvert n \cdot P - 4 \rvert}{\lVert n \rVert}$ | $\sqrt{\frac{1 + 4 + 4}{81}} = \frac{\lvert -1 \rvert}{3}$ | $\frac{1}{3}$ |
 | Perpendicularity check | Compare $\overrightarrow{PQ}$ with $n$; dot with $u, v \subset \Pi$ | $\overrightarrow{PQ} = \frac{1}{9} n$; $\overrightarrow{PQ} \cdot u = 0$, $\overrightarrow{PQ} \cdot v = 0$ | $PQ \perp \Pi$ ✓ |
 
 ---
