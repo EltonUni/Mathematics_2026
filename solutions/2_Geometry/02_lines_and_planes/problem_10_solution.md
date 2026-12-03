@@ -22,21 +22,21 @@ Let $P = (x_0, y_0, z_0)$ be a point in $\mathbb{R}^3$ and $\Pi: Ax + By + Cz = 
 The unique line $L$ passing through $P$ and perpendicular to $\Pi$ uses $n$ as its direction vector:
 
 $$
-L: X(t) = P + t\,n = (x_0 + At,\ y_0 + Bt,\ z_0 + Ct), \qquad t \in \mathbb{R}.
+L: X(t) = P + t n = (x_0 + At,\ y_0 + Bt,\ z_0 + Ct), \qquad t \in \mathbb{R}.
 $$
 
 **2. Orthogonal projection $Q$:**
-The orthogonal projection $Q = \mathrm{proj}_\Pi(P)$ is the unique point where the normal line $L$ intersects the plane $\Pi$ (so $Q \in \Pi$ and $\overrightarrow{PQ} \perp \Pi$). Substituting $X(t) = P + t\,n$ into $n \cdot X = d$ gives the parameter $t^*$:
+The orthogonal projection $Q = \mathrm{proj}_\Pi(P)$ is the unique point where the normal line $L$ intersects the plane $\Pi$ (so $Q \in \Pi$ and $\overrightarrow{PQ} \perp \Pi$). Substituting $X(t) = P + t n$ into $n \cdot X = d$ gives the parameter $t^{\ast}$:
 
 $$
-n \cdot (P + t^*\,n) = d \implies t^* = \frac{d - n \cdot P}{\|n\|^2}, \qquad Q = P + t^*\,n.
+n \cdot (P + t^{\ast} n) = d \implies t^{\ast} = \frac{d - n \cdot P}{\lVert n \rVert^2}, \qquad Q = P + t^{\ast} n.
 $$
 
 **3. Reflection $P'$ across $\Pi$:**
 By symmetry across the mirror plane $\Pi$, the projection $Q$ is the **midpoint** of the segment $PP'$ joining $P$ and its reflection $P'$. Equivalently, stepping twice as far along the normal vector from $P$ reaches $P'$:
 
 $$
-Q = \frac{P + P'}{2} \iff P' = 2Q - P = P + 2\overrightarrow{PQ} = P + 2t^*\,n.
+Q = \frac{P + P'}{2} \iff P' = 2Q - P = P + 2\overrightarrow{PQ} = P + 2t^{\ast} n.
 $$
 
 ---
@@ -46,7 +46,7 @@ $$
 Read the normal vector $n$ from $\Pi: x + y + z = 3$:
 
 $$
-n = (1, 1, 1), \qquad \|n\|^2 = 1^2 + 1^2 + 1^2 = 3 \neq 0.
+n = (1, 1, 1), \qquad \lVert n \rVert^2 = 1^2 + 1^2 + 1^2 = 3 \neq 0.
 $$
 
 **1. Write the normal line $L$ through $P = (2, 1, 3)$:**
@@ -118,7 +118,7 @@ $$
 $$
 
 **3. Additional geometric symmetry checks:**
-- **Equal distances to $\Pi$:** $d(P, \Pi) = \|\overrightarrow{PQ}\| = \|(-1, -1, -1)\| = \sqrt{3}$ and $d(P', \Pi) = \|\overrightarrow{P'Q}\| = \|(1, 1, 1)\| = \sqrt{3}$, with $P$ and $P'$ on opposite sides of $\Pi$ ($2 + 1 + 3 - 3 = +3 > 0$ vs. $0 - 1 + 1 - 3 = -3 < 0$).
+- **Equal distances to $\Pi$:** $d(P, \Pi) = \lVert \overrightarrow{PQ} \rVert = \lVert (-1, -1, -1) \rVert = \sqrt{3}$ and $d(P', \Pi) = \lVert \overrightarrow{P'Q} \rVert = \lVert (1, 1, 1) \rVert = \sqrt{3}$, with $P$ and $P'$ on opposite sides of $\Pi$ ($2 + 1 + 3 - 3 = +3 > 0$ vs. $0 - 1 + 1 - 3 = -3 < 0$).
 - **Segment perpendicular to $\Pi$:** $\overrightarrow{PP'} = P' - P = (-2, -2, -2) = -2(1, 1, 1) = -2n$, confirming that $PP'$ is perpendicular to the plane. $\checkmark$
 
 ---
@@ -127,7 +127,7 @@ $$
 
 | Item / Check | Formula / Method | Calculation | Result |
 |---|---|---|---|
-| Normal line $L$ through $P$ | $P + t\,n$ ($t \in \mathbb{R}$) | $(2, 1, 3) + t(1, 1, 1)$ | $(2 + t,\ 1 + t,\ 3 + t)$ |
+| Normal line $L$ through $P$ | $P + t n$ ($t \in \mathbb{R}$) | $(2, 1, 3) + t(1, 1, 1)$ | $(2 + t,\ 1 + t,\ 3 + t)$ |
 | Orthogonal projection $Q$ | Intersect $L$ with $x + y + z = 3$ | $6 + 3t = 3 \implies t = -1$ | $Q = (1, 0, 2)$ |
 | Reflection $P'$ across $\Pi$ | $2Q - P$ (or $P + 2\overrightarrow{PQ}$) | $2(1, 0, 2) - (2, 1, 3)$ | $P' = (0, -1, 1)$ |
 | Midpoint $M$ of $PP'$ | $\frac{P + P'}{2}$ | $\left(\frac{2+0}{2},\ \frac{1-1}{2},\ \frac{3+1}{2}\right)$ | $M = (1, 0, 2) = Q$ |
