@@ -24,7 +24,7 @@ $$
 v = \overrightarrow{AB} = B - A = (x_2 - x_1,\ y_2 - y_1).
 $$
 
-Any nonzero scalar multiple $k v$ ($k \neq 0$) points along the same line and is also a valid direction vector.
+Any nonzero scalar multiple $k v$, where $k \neq 0$, points along the same line and is also a valid direction vector.
 
 **2. Parametric form:** Starting at anchor point $A = (x_1, y_1)$ and moving along direction $v = (v_1, v_2)$ by a real parameter $t \in \mathbb{R}$ traces out every point $(x, y) \in L$:
 
@@ -62,7 +62,7 @@ $$
 \boxed{v = (3, -3)}
 $$
 
-(or simplified: $v_0 = (1, -1)$).
+In simplified form, we can also use $v_0 = (1, -1)$.
 
 ---
 
@@ -177,8 +177,8 @@ Both points satisfy both descriptions of the line.
 
 | Item | Formula / Method | Result | Verification |
 |---|---|---|---|
-| Direction vector $v$ | $B - A$ | $(3, -3)$ (or $(1, -1)$) | $\lVert v \rVert = 3\sqrt{2} \neq 0$ |
-| Parametric form | $A + t v$ ($t \in \mathbb{R}$) | $(x, y) = (1, 2) + t(3, -3)$ | $t = 0 \to A$, $t = 1 \to B$ ✓ |
+| Direction vector $v$ | $B - A$ | $(3, -3)$ or $(1, -1)$ | $\lVert v \rVert = 3\sqrt{2} \neq 0$ |
+| Parametric form | $A + t v$, $t \in \mathbb{R}$ | $(x, y) = (1, 2) + t(3, -3)$ | $t = 0 \to A$, $t = 1 \to B$ ✓ |
 | Normal vector $n$ | $n \cdot v = 0$ | $(1, 1)$ | $(1, 1) \cdot (3, -3) = 0$ ✓ |
 | General form | $n \cdot (P - A) = 0$ | $x + y - 3 = 0$ | $A: 1+2-3=0$ ✓; $B: 4-1-3=0$ ✓ |
 
@@ -188,11 +188,11 @@ Both points satisfy both descriptions of the line.
 
 $$
 \boxed{
-\text{Parametric form: } (x, y) = (1, 2) + t(3, -3)\ (t \in \mathbb{R}), \qquad
+\text{Parametric form: } (x, y) = (1, 2) + t(3, -3), \quad t \in \mathbb{R}, \qquad
 \text{General form: } x + y - 3 = 0
 }
 $$
 
-- **Direction vector:** $v = (3, -3)$ (or simplified $v_0 = (1, -1)$).
-- **Normal vector:** $n = (1, 1)$ (satisfying $n \cdot v = 0$).
-- **Verification:** Substituting $A = (1, 2)$ gives $1 + 2 - 3 = 0$, and substituting $B = (4, -1)$ gives $4 + (-1) - 3 = 0$, confirming that both points lie on the line.
+- **Direction vector:** $v = (3, -3)$, or simplified $v_0 = (1, -1)$.
+- **Normal vector:** $n = (1, 1)$, satisfying $n \cdot v = 0$.
+- **Verification:** Substituting $A = (1, 2)$ gives $1 + 2 - 3 = 0$, and substituting $B = (4, -1)$ gives $4 + (-1) - 3 = 0$, confirming that both points lie on the line.s
