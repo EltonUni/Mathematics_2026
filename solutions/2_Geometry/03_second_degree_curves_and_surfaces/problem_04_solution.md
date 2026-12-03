@@ -70,7 +70,7 @@ Take the square root of both sides:
 
 $$y = \pm \sqrt{36} = \pm 6.$$
 
-This yields two symmetric points on the parabola at $x = 3$ (the endpoints of the latus rectum passing through the focus $F = (3, 0)$):
+This yields two symmetric points on the parabola at $x = 3$, which are the endpoints of the latus rectum passing through the focus $F = (3, 0)$:
 
 $$P_1 = (3, 6) \qquad \text{and} \qquad P_2 = (3, -6).$$
 
