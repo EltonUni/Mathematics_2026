@@ -20,7 +20,7 @@ Compare the two formulas and explain their common connection with the normal dir
 
 ## Step 1: Mechanism — Unified Distance Formula via the Normal Direction
 
-Both a line in $\mathbb{R}^2$, given by $Ax + By + C = 0$, and a plane in $\mathbb{R}^3$, given by $Ax + By + Cz + D = 0$, are codimension-$1$ **affine hyperplanes** defined by a nonzero normal vector $n$ and a scalar constant:
+Both a line in $\mathbb{R}^2$, given by $Ax + By + C = 0$, and a plane in $\mathbb{R}^3$, given by $Ax + By + Cz + D = 0$, are codimension-1 **affine hyperplanes** defined by a nonzero normal vector $n$ and a scalar constant:
 
 **1. Point-to-line distance in two dimensions:**
 For a point $P = (x_0, y_0)$ and a line $L: Ax + By + C = 0$ in $\mathbb{R}^2$ with normal vector $n_L = (A, B) \neq (0, 0)$, the shortest distance is
@@ -65,7 +65,13 @@ d(P, L) = \frac{8}{5} = 1.6.
 $$
 
 **Independent verification via orthogonal projection:**
-Choose an anchor point on $L$, such as $P_0 = (2, 1)$, which satisfies $3(2) + 4(1) - 10 = 0$. Forming $\overrightarrow{P_0 P} = P - P_0 = (2 - 2,\ 3 - 1) = (0, 2)$ and projecting onto the unit normal $\hat{n}_L = \frac{n_L}{\lVert n_L \rVert} = \left(\frac{3}{5},\ \frac{4}{5}\right)$ gives:
+Choose an anchor point on $L$, such as $P_0 = (2, 1)$, which satisfies $3(2) + 4(1) - 10 = 0$. Forming $\overrightarrow{P_0 P} = P - P_0 = (2 - 2,\ 3 - 1) = (0, 2)$ and using the unit normal
+
+$$
+\hat{n}_L = \frac{n_L}{\lVert n_L \rVert} = \left(\frac{3}{5},\ \frac{4}{5}\right),
+$$
+
+the orthogonal projection gives:
 
 $$
 d(P, L) = |\overrightarrow{P_0 P} \cdot \hat{n}_L| = \left|(0, 2) \cdot \left(\frac{3}{5},\ \frac{4}{5}\right)\right| = \left|0 + \frac{8}{5}\right| = \frac{8}{5}. \quad \checkmark
@@ -108,7 +114,13 @@ d(Q, \Pi) = \frac{5}{3}.
 $$
 
 **Independent verification via orthogonal projection:**
-Choose an anchor point on $\Pi$, such as $Q_0 = (2, 0, 0)$, which satisfies $2(2) - 2(0) + 0 - 4 = 0$. Forming $\overrightarrow{Q_0 Q} = Q - Q_0 = (2 - 2,\ -1 - 0,\ 3 - 0) = (0, -1, 3)$ and projecting onto the unit normal $\hat{n}_\Pi = \frac{n_\Pi}{\lVert n_\Pi \rVert} = \left(\frac{2}{3},\ -\frac{2}{3},\ \frac{1}{3}\right)$ gives:
+Choose an anchor point on $\Pi$, such as $Q_0 = (2, 0, 0)$, which satisfies $2(2) - 2(0) + 0 - 4 = 0$. Forming $\overrightarrow{Q_0 Q} = Q - Q_0 = (2 - 2,\ -1 - 0,\ 3 - 0) = (0, -1, 3)$ and using the unit normal
+
+$$
+\hat{n}_\Pi = \frac{n_\Pi}{\lVert n_\Pi \rVert} = \left(\frac{2}{3},\ -\frac{2}{3},\ \frac{1}{3}\right),
+$$
+
+the orthogonal projection gives:
 
 $$
 d(Q, \Pi) = |\overrightarrow{Q_0 Q} \cdot \hat{n}_\Pi| = \left|(0, -1, 3) \cdot \left(\frac{2}{3},\ -\frac{2}{3},\ \frac{1}{3}\right)\right| = \left|0 + \frac{2}{3} + \frac{3}{3}\right| = \frac{5}{3}. \quad \checkmark
