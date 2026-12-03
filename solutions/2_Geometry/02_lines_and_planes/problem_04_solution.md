@@ -22,7 +22,7 @@ First construct two vectors lying in the plane, and then use the cross product. 
 
 ## Step 1: Mechanism — Constructing a Plane from Three Points
 
-Three non-collinear points $A, B, C \in \mathbb{R}^3$ uniquely determine a flat plane $\Pi$ in three-dimensional space:
+Three non-collinear points $A, B, C \in \mathbb{R}^3$ uniquely determine a plane $\Pi$ in three-dimensional space via three steps:
 
 **1. Two in-plane direction vectors:** Anchoring two displacement vectors at a common vertex $A$ produces two vectors lying entirely within the plane $\Pi$:
 
@@ -30,7 +30,7 @@ $$
 u = \overrightarrow{AB} = B - A, \qquad v = \overrightarrow{AC} = C - A.
 $$
 
-Because $A, B, C$ are non-collinear, $u$ and $v$ are linearly independent and span the plane $\Pi$.
+Because $A$, $B$, and $C$ are non-collinear, $u$ and $v$ are linearly independent and span the direction space of $\Pi$.
 
 **2. Normal vector via the cross product:** Taking the cross product of $u$ and $v$ yields a nonzero vector perpendicular to both $u$ and $v$, and hence perpendicular to the entire plane $\Pi$:
 
@@ -59,7 +59,7 @@ v = \overrightarrow{AC} = C - A = (0 - 1,\ 0 - 0,\ 1 - 0) = (-1, 0, 1).
 $$
 
 **Non-collinearity check:**
-The vector $u = (-1, 1, 0)$ has third component $0$ while $v = (-1, 0, 1)$ has third component $1$ (and similarly for their second components). Thus neither vector is a scalar multiple of the other, confirming that $A$, $B$, and $C$ are non-collinear and uniquely define a plane.
+The vector $u = (-1, 1, 0)$ has third component $0$, while $v = (-1, 0, 1)$ has third component $1$. Because neither vector is a scalar multiple of the other, $A$, $B$, and $C$ are non-collinear and uniquely define a plane.
 
 Therefore:
 
@@ -80,7 +80,7 @@ $$
 Evaluate each $2 \times 2$ determinant:
 
 $$
-n = (1 \cdot 1 - 0 \cdot 0)\mathbf{i} - \big((-1) \cdot 1 - 0 \cdot (-1)\big)\mathbf{j} + \big((-1) \cdot 0 - 1 \cdot (-1)\big)\mathbf{k}.
+n = (1 \cdot 1 - 0 \cdot 0)\mathbf{i} - ((-1) \cdot 1 - 0 \cdot (-1))\mathbf{j} + ((-1) \cdot 0 - 1 \cdot (-1))\mathbf{k}.
 $$
 
 Simplify the components:
@@ -91,7 +91,7 @@ $$
 
 **Quick verification of $n$:**
 
-- **Nonzero length:** $\|n\| = \sqrt{1^2 + 1^2 + 1^2} = \sqrt{3} \neq 0$.
+- **Nonzero length:** $\lVert n \rVert = \sqrt{1^2 + 1^2 + 1^2} = \sqrt{3} \neq 0$.
 - **Orthogonality to $u$ and $v$:**
 
 $$
@@ -123,13 +123,15 @@ $$
 Expand and simplify to obtain the Cartesian equation of the plane:
 
 $$
-x - 1 + y + z = 0 \iff x + y + z = 1 \quad (\text{or } x + y + z - 1 = 0).
+x - 1 + y + z = 0 \iff x + y + z = 1.
 $$
+
+In zero-right-hand-side form, this is equivalently written as $x + y + z - 1 = 0$.
 
 Therefore:
 
 $$
-\boxed{x + y + z = 1} \quad (\text{equivalently, } x + y + z - 1 = 0)
+\boxed{x + y + z = 1}
 $$
 
 ---
@@ -156,7 +158,7 @@ $$
 0 + 0 + 1 = 1. \quad \checkmark
 $$
 
-All three points satisfy the equation identically. *(Geometrically, this is the plane that intercepts each coordinate axis at $1$.)*
+All three points satisfy the equation identically. Geometrically, this is the plane that intercepts each coordinate axis at $1$.
 
 ---
 
@@ -166,18 +168,19 @@ All three points satisfy the equation identically. *(Geometrically, this is the 
 |---|---|---|---|
 | In-plane vector $u = \overrightarrow{AB}$ | $B - A$ | $(0 - 1,\ 1 - 0,\ 0 - 0)$ | $(-1, 1, 0)$ |
 | In-plane vector $v = \overrightarrow{AC}$ | $C - A$ | $(0 - 1,\ 0 - 0,\ 1 - 0)$ | $(-1, 0, 1)$ |
-| Normal vector $n = u \times v$ | $3 \times 3$ determinant | $(1 - 0,\ -(-1 - 0),\ (0 + 1))$ | $(1, 1, 1)$ ($\lVert n \rVert = \sqrt{3} \neq 0$) |
-| Plane equation | $n \cdot (X - A) = 0$ | $1(x - 1) + 1(y) + 1(z) = 0$ | $x + y + z = 1$ (or $x + y + z - 1 = 0$) |
-| Verification on $A, B, C$ | Substitute each point | $A: 1+0+0=1$; $B: 0+1+0=1$; $C: 0+0+1=1$ | All 3 points satisfy the equation ✓ |
+| Normal vector $n = u \times v$ | $3 \times 3$ determinant | $(1 - 0,\ -(-1 - 0),\ 0 + 1)$ | $(1, 1, 1)$ with $\lVert n \rVert = \sqrt{3} \neq 0$ |
+| Plane equation | $n \cdot (X - A) = 0$ | $1(x - 1) + 1(y) + 1(z) = 0$ | $x + y + z = 1$, or $x + y + z - 1 = 0$ |
+| Verification on $A, B, C$ | Substitute each point | $A: 1+0+0=1$, $B: 0+1+0=1$, $C: 0+0+1=1$ | All 3 points satisfy the equation ✓ |
 
 ---
 
 ## Final answer
 
 $$
-\boxed{x + y + z = 1} \quad (\text{equivalently, } x + y + z - 1 = 0)
+\boxed{x + y + z = 1}
 $$
 
+- **Equivalent zero-right-hand-side form:** $x + y + z - 1 = 0$.
 - **Two in-plane vectors:** $u = \overrightarrow{AB} = (-1, 1, 0)$ and $v = \overrightarrow{AC} = (-1, 0, 1)$.
 - **Normal vector:** $n = u \times v = (1, 1, 1)$.
 - **Verification:** Substituting $A = (1, 0, 0)$, $B = (0, 1, 0)$, and $C = (0, 0, 1)$ into $x + y + z = 1$ gives $1 = 1$ in every case, confirming that all three points lie on the plane.
