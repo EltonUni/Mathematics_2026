@@ -105,7 +105,7 @@ $$
 \lim_{n\to\infty}\frac{2n^3 - n}{5n^2 + 1} = \lim_{n\to\infty}\frac{2n - \dfrac{1}{n}}{5 + \dfrac{1}{n^2}} = +\infty.
 $$
 
-*(Note: In the sense of finite real limits, the sequence diverges, specifically diverging to $+\infty$.)*
+Note: In the sense of finite real limits, the sequence diverges, specifically diverging to $+\infty$.
 
 Therefore:
 
