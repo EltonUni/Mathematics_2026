@@ -4,15 +4,11 @@
 
 Compare
 
-$$
-x^2+y^2-z^2=1
-$$
+$$x^2+y^2-z^2=1$$
 
 and
 
-$$
-x^2+y^2-z^2=-1
-$$
+$$x^2+y^2-z^2=-1$$
 
 For several values $z=c$, check whether the cross-section exists and what its radius is. Based on this, describe qualitatively the difference between the surfaces and make sketches.
 
@@ -22,17 +18,13 @@ To understand a surface in three-dimensional space, examine its horizontal cross
 
 Set:
 
-$$
-z=c
-$$
+$$z=c$$
 
 Then substitute this value into the surface equation.
 
 A circle in the horizontal plane has the canonical equation:
 
-$$
-x^2+y^2=r^2
-$$
+$$x^2+y^2=r^2$$
 
 where $r$ is its radius.
 
@@ -52,45 +44,31 @@ The main goal is to determine how the radius changes as $c$ changes.
 
 Start with the given equation:
 
-$$
-x^2+y^2-z^2=1
-$$
+$$x^2+y^2-z^2=1$$
 
 Set:
 
-$$
-z=c
-$$
+$$z=c$$
 
 Substitute into the equation:
 
-$$
-x^2+y^2-c^2=1
-$$
+$$x^2+y^2-c^2=1$$
 
 Move $c^2$ to the right-hand side:
 
-$$
-\boxed{x^2+y^2=1+c^2}
-$$
+$$\boxed{x^2+y^2=1+c^2}$$
 
 Compare this with the equation of a circle:
 
-$$
-x^2+y^2=r^2
-$$
+$$x^2+y^2=r^2$$
 
 Therefore:
 
-$$
-r^2=1+c^2
-$$
+$$r^2=1+c^2$$
 
 Taking the square root:
 
-$$
-\boxed{r=\sqrt{1+c^2}}
-$$
+$$\boxed{r=\sqrt{1+c^2}}$$
 
 ### Step 1.2: Check several values of $c$
 
@@ -98,19 +76,13 @@ $$
 
 Substitute $c=0$:
 
-$$
-x^2+y^2=1+0^2
-$$
+$$x^2+y^2=1+0^2$$
 
-$$
-\boxed{x^2+y^2=1}
-$$
+$$\boxed{x^2+y^2=1}$$
 
 The radius is:
 
-$$
-r=\sqrt{1}=1
-$$
+$$r=\sqrt{1}=1$$
 
 The cross-section is a circle with radius $1$.
 
@@ -118,19 +90,13 @@ The cross-section is a circle with radius $1$.
 
 Substitute $c=1$:
 
-$$
-x^2+y^2=1+1^2
-$$
+$$x^2+y^2=1+1^2$$
 
-$$
-\boxed{x^2+y^2=2}
-$$
+$$\boxed{x^2+y^2=2}$$
 
 The radius is:
 
-$$
-r=\sqrt{2}
-$$
+$$r=\sqrt{2}$$
 
 The cross-section is a circle with radius $\sqrt{2}$.
 
@@ -138,19 +104,13 @@ The cross-section is a circle with radius $\sqrt{2}$.
 
 Substitute $c=-1$:
 
-$$
-x^2+y^2=1+(-1)^2
-$$
+$$x^2+y^2=1+(-1)^2$$
 
-$$
-\boxed{x^2+y^2=2}
-$$
+$$\boxed{x^2+y^2=2}$$
 
 The radius is:
 
-$$
-r=\sqrt{2}
-$$
+$$r=\sqrt{2}$$
 
 The cross-section has the same radius as the one at $z=1$.
 
@@ -158,19 +118,13 @@ The cross-section has the same radius as the one at $z=1$.
 
 Substitute $c=2$:
 
-$$
-x^2+y^2=1+2^2
-$$
+$$x^2+y^2=1+2^2$$
 
-$$
-\boxed{x^2+y^2=5}
-$$
+$$\boxed{x^2+y^2=5}$$
 
 The radius is:
 
-$$
-r=\sqrt{5}
-$$
+$$r=\sqrt{5}$$
 
 The cross-section is a circle with radius $\sqrt{5}$.
 
@@ -178,19 +132,13 @@ The cross-section is a circle with radius $\sqrt{5}$.
 
 Substitute $c=-2$:
 
-$$
-x^2+y^2=1+(-2)^2
-$$
+$$x^2+y^2=1+(-2)^2$$
 
-$$
-\boxed{x^2+y^2=5}
-$$
+$$\boxed{x^2+y^2=5}$$
 
 The radius is:
 
-$$
-r=\sqrt{5}
-$$
+$$r=\sqrt{5}$$
 
 The cross-section has the same radius as the one at $z=2$.
 
@@ -198,21 +146,15 @@ The cross-section has the same radius as the one at $z=2$.
 
 The general radius is:
 
-$$
-r=\sqrt{1+c^2}
-$$
+$$r=\sqrt{1+c^2}$$
 
 Since:
 
-$$
-c^2\geq 0
-$$
+$$c^2\geq 0$$
 
 we have:
 
-$$
-1+c^2\geq 1>0
-$$
+$$1+c^2\geq 1>0$$
 
 Therefore, the radius is always a positive real number.
 
@@ -224,41 +166,45 @@ This means that:
 
 The smallest radius occurs at $c=0$:
 
-$$
-\boxed{r_{\min}=1}
-$$
+$$\boxed{r_{\min}=1}$$
 
-As $|c|$ increases, the radius increases.
+As $\vert{}c\vert{}$ increases, the radius increases.
 
 ### Step 1.4: Describe the surface and make a sketch
 
 The surface has the following properties:
 
 - Every horizontal cross-section is a circle.
-- The smallest circle is at $z=0$.
-- The radius increases in both positive and negative $z$-directions.
-- The surface is connected.
+- The smallest circle (the waist or throat) has radius $r_{\min} = 1$ at $z=0$.
+- The radius $r = \sqrt{1+c^2}$ widens smoothly in both positive and negative $z$-directions as $\vert{}z\vert{}$ grows.
+- The surface is connected in a single piece.
 
 This surface is a one-sheet hyperboloid.
 
-Its shape resembles an hourglass or a cooling tower.
+Its shape resembles an hourglass or a cooling tower, pinching inward to its narrowest waist at $z=0$ and flaring outward toward both top and bottom:
 
 ```text
-                  z
-                  |
-              __________
-            /            \
-           /              \
-          /                \
-         /                  \
-          \                /
-           \              /
-            \____________/
-                  |
-                  |
+                      z
+                      ^
+                      |
+           . - ~ ~ ~ ~ ~ ~ - .        <-- wide upper circle (z > 0, r = sqrt(1 + c^2))
+        .'            |            '.
+       (--------------+--------------)
+        '.            |            .'
+          \       . - ~ - .       /
+           \     (----+----)     /    <-- narrowest waist at z = 0 (r_min = 1)
+            \     ' - - - '     /
+          .'          |          '.
+        .'        . - ~ - .        '.
+       (--------------+--------------)
+        '.            |            .'
+           ' - ~ ~ ~ ~ ~ ~ - '        <-- wide lower circle (z < 0, r = sqrt(1 + c^2))
+                      |
+
+       One-sheet hyperboloid (narrow waist at z = 0, widening as |z| grows)
 ```
 
-The sketch illustrates the narrowing around the middle and the widening toward both ends.
+The sketch illustrates the inward narrowing around the middle waist at $z=0$ and the outward flaring as $\vert{}z\vert{}$ grows.
 
 ---
 
@@ -268,45 +214,31 @@ The sketch illustrates the narrowing around the middle and the widening toward b
 
 Start with the given equation:
 
-$$
-x^2+y^2-z^2=-1
-$$
+$$x^2+y^2-z^2=-1$$
 
 Set:
 
-$$
-z=c
-$$
+$$z=c$$
 
 Substitute into the equation:
 
-$$
-x^2+y^2-c^2=-1
-$$
+$$x^2+y^2-c^2=-1$$
 
 Move $c^2$ to the right-hand side and simplify:
 
-$$
-\boxed{x^2+y^2=c^2-1}
-$$
+$$\boxed{x^2+y^2=c^2-1}$$
 
 Compare this with the equation of a circle:
 
-$$
-x^2+y^2=r^2
-$$
+$$x^2+y^2=r^2$$
 
 Therefore:
 
-$$
-r^2=c^2-1
-$$
+$$r^2=c^2-1$$
 
 Taking the square root:
 
-$$
-\boxed{r=\sqrt{c^2-1}}
-$$
+$$\boxed{r=\sqrt{c^2-1}}$$
 
 However, the expression under the square root must be nonnegative for a real cross-section to exist.
 
@@ -314,27 +246,21 @@ However, the expression under the square root must be nonnegative for a real cro
 
 We require:
 
-$$
-c^2-1\geq 0
-$$
+$$c^2-1\geq 0$$
 
 Therefore:
 
-$$
-c^2\geq 1
-$$
+$$c^2\geq 1$$
 
 Taking the absolute value:
 
-$$
-\boxed{|c|\geq 1}
-$$
+$$\boxed{\vert{}c\vert{}\geq 1}$$
 
 There are three possibilities:
 
-- If $|c|>1$, the cross-section is a circle.
-- If $|c|=1$, the cross-section is a single point.
-- If $|c|<1$, no real cross-section exists.
+- If $\vert{}c\vert{}>1$, the cross-section is a circle.
+- If $\vert{}c\vert{}=1$, the cross-section is a single point.
+- If $\vert{}c\vert{}<1$, no real cross-section exists.
 
 ### Step 2.3: Check several values of $c$
 
@@ -342,13 +268,9 @@ There are three possibilities:
 
 Substitute $c=0$:
 
-$$
-x^2+y^2=0^2-1
-$$
+$$x^2+y^2=0^2-1$$
 
-$$
-\boxed{x^2+y^2=-1}
-$$
+$$\boxed{x^2+y^2=-1}$$
 
 This is impossible because the sum of two squares cannot be negative.
 
@@ -358,67 +280,45 @@ Therefore, no real cross-section exists at $z=0$.
 
 Substitute $c=1$:
 
-$$
-x^2+y^2=1^2-1
-$$
+$$x^2+y^2=1^2-1$$
 
-$$
-\boxed{x^2+y^2=0}
-$$
+$$\boxed{x^2+y^2=0}$$
 
 The only solution is:
 
-$$
-x=0,\qquad y=0
-$$
+$$x=0,\qquad y=0$$
 
 Therefore, the cross-section is a single point:
 
-$$
-\boxed{(0,0,1)}
-$$
+$$\boxed{(0,0,1)}$$
 
 **Case 3: $z=-1$**
 
 Substitute $c=-1$:
 
-$$
-x^2+y^2=(-1)^2-1
-$$
+$$x^2+y^2=(-1)^2-1$$
 
-$$
-\boxed{x^2+y^2=0}
-$$
+$$\boxed{x^2+y^2=0}$$
 
 The only solution is:
 
-$$
-x=0,\qquad y=0
-$$
+$$x=0,\qquad y=0$$
 
 Therefore, the cross-section is a single point:
 
-$$
-\boxed{(0,0,-1)}
-$$
+$$\boxed{(0,0,-1)}$$
 
 **Case 4: $z=2$**
 
 Substitute $c=2$:
 
-$$
-x^2+y^2=2^2-1
-$$
+$$x^2+y^2=2^2-1$$
 
-$$
-\boxed{x^2+y^2=3}
-$$
+$$\boxed{x^2+y^2=3}$$
 
 The radius is:
 
-$$
-r=\sqrt{3}
-$$
+$$r=\sqrt{3}$$
 
 The cross-section is a circle with radius $\sqrt{3}$.
 
@@ -426,19 +326,13 @@ The cross-section is a circle with radius $\sqrt{3}$.
 
 Substitute $c=-2$:
 
-$$
-x^2+y^2=(-2)^2-1
-$$
+$$x^2+y^2=(-2)^2-1$$
 
-$$
-\boxed{x^2+y^2=3}
-$$
+$$\boxed{x^2+y^2=3}$$
 
 The radius is:
 
-$$
-r=\sqrt{3}
-$$
+$$r=\sqrt{3}$$
 
 The cross-section has the same radius as the one at $z=2$.
 
@@ -446,36 +340,45 @@ The cross-section has the same radius as the one at $z=2$.
 
 The surface has the following properties:
 
-- No horizontal cross-sections exist for $-1<z<1$.
-- At $z=1$ and $z=-1$, the cross-sections are single points.
-- For $z>1$, circular cross-sections exist and increase in size.
-- For $z<-1$, circular cross-sections also exist and increase in size as we move downward.
-- The surface consists of two disconnected parts.
+- No horizontal cross-sections exist in the empty gap $-1<z<1$.
+- At $z=1$ and $z=-1$, the cross-sections are single apex points $(0,0,1)$ and $(0,0,-1)$.
+- For $z>1$, circular cross-sections emerge from $(0,0,1)$ and widen upward as $z$ increases.
+- For $z<-1$, circular cross-sections emerge from $(0,0,-1)$ and widen downward as $z$ decreases.
+- The surface consists of two disconnected bowl-like sheets facing away from each other.
 
-This surface is a two-sheet hyperboloid.
+This surface is a two-sheet hyperboloid:
 
 ```text
-                  z
-                  |
-             __________
-            /          \
-           /            \
-          /              \
-          \              /
-           \____________/
-                  |
-                  |
-             (no surface)
-                  |
-             __________
-            \          /
-             \        /
-              \______/
-                  |
-                  z
+                      z
+                      ^
+                      |
+           . - ~ ~ ~ ~ ~ ~ - .        <-- upper sheet widens for z > 1
+        .'            |            '.
+       (--------------+--------------)
+        '.            |            .'
+          \       . - ~ - .       /
+           \     (----+----)     /
+            '.    ' - - - '    .'
+              '.      |      .'
+                ' . (0,0,1) '         <-- upper vertex point at z = 1
+                      |
+               (empty gap: -1 < z < 1)
+                      |
+                . ' (0,0,-1) .        <-- lower vertex point at z = -1
+              .'      |      '.
+            .'    . - ~ - .    '.
+           /     (----+----)     \
+          /       ' - - - '       \
+        .'            |            '.
+       (--------------+--------------)
+        '.            |            .'
+           ' - ~ ~ ~ ~ ~ ~ - '        <-- lower sheet widens for z < -1
+                      |
+
+       Two-sheet hyperboloid (starts at points z = +/-1 and widens outward)
 ```
 
-The two separate parts begin at $z=1$ and $z=-1$ and extend in opposite directions.
+The two separate sheets start at the vertex points $(0,0,1)$ and $(0,0,-1)$ and widen outward in opposite directions, separated by the empty gap $-1 < z < 1$.
 
 ---
 
