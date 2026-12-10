@@ -8,7 +8,7 @@ $$
 a_n = \frac{4n^2 - 3n + 1}{2n^2 + 5n - 7}.
 $$
 
-*(Note: At $n = 1$, the denominator equals $2(1)^2 + 5(1) - 7 = 0$, so the sequence is defined starting from $n \ge 2$; excluding a single initial term does not affect the limit as $n \to \infty$.)*
+Note: At $n = 1$, the denominator equals $2(1)^2 + 5(1) - 7 = 0$, so the sequence is defined starting from $n \ge 2$; excluding a single initial term does not affect the limit as $n \to \infty$.
 
 ## Problem statement
 
