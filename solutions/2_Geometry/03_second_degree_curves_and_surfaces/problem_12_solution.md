@@ -20,15 +20,11 @@ We need to find an equation that satisfies all three given conditions.
 
 Set:
 
-$$
-z=c
-$$
+$$z=c$$
 
 If the cross-sections are circles, their equation should have the form:
 
-$$
-x^2+y^2=r^2
-$$
+$$x^2+y^2=r^2$$
 
 where $r$ is the radius.
 
@@ -40,9 +36,7 @@ At $z=0$, the circle must reduce to a single point.
 
 This means:
 
-$$
-x^2+y^2=0
-$$
+$$x^2+y^2=0$$
 
 The only solution is $x=y=0$.
 
@@ -54,9 +48,7 @@ The resulting equations should describe parabolas.
 
 A suitable choice is:
 
-$$
-\boxed{z=x^2+y^2}
-$$
+$$\boxed{z=x^2+y^2}$$
 
 This equation is simple and satisfies all three conditions.
 
@@ -66,9 +58,7 @@ This equation is simple and satisfies all three conditions.
 
 We propose the following equation:
 
-$$
-\boxed{z=x^2+y^2}
-$$
+$$\boxed{z=x^2+y^2}$$
 
 This equation describes a surface whose height depends on the sum of the squares of the two horizontal coordinates.
 
@@ -78,33 +68,23 @@ We will verify each of the three given conditions.
 
 Set:
 
-$$
-z=0
-$$
+$$z=0$$
 
 Substitute into the proposed equation:
 
-$$
-0=x^2+y^2
-$$
+$$0=x^2+y^2$$
 
 Rearrange:
 
-$$
-x^2+y^2=0
-$$
+$$x^2+y^2=0$$
 
 Since both squares are nonnegative, their sum can equal zero only when:
 
-$$
-x=0,\qquad y=0
-$$
+$$x=0,\qquad y=0$$
 
 Therefore, the cross-section consists of exactly one point:
 
-$$
-\boxed{(0,0,0)}
-$$
+$$\boxed{(0,0,0)}$$
 
 This satisfies the first condition.
 
@@ -112,39 +92,27 @@ This satisfies the first condition.
 
 Now set:
 
-$$
-z=c
-$$
+$$z=c$$
 
 Substitute into the proposed equation:
 
-$$
-c=x^2+y^2
-$$
+$$c=x^2+y^2$$
 
 Rearrange:
 
-$$
-\boxed{x^2+y^2=c}
-$$
+$$\boxed{x^2+y^2=c}$$
 
 Compare this with the canonical equation of a circle:
 
-$$
-x^2+y^2=r^2
-$$
+$$x^2+y^2=r^2$$
 
 We obtain:
 
-$$
-r^2=c
-$$
+$$r^2=c$$
 
 Therefore, the radius is:
 
-$$
-\boxed{r=\sqrt{c}}
-$$
+$$\boxed{r=\sqrt{c}}$$
 
 Now examine different values of $c$.
 
@@ -152,15 +120,11 @@ Now examine different values of $c$.
 
 The equation:
 
-$$
-x^2+y^2=c
-$$
+$$x^2+y^2=c$$
 
 describes a circle with radius:
 
-$$
-r=\sqrt{c}
-$$
+$$r=\sqrt{c}$$
 
 As $c$ increases, the radius also increases.
 
@@ -174,15 +138,11 @@ For example:
 
 The equation becomes:
 
-$$
-x^2+y^2=0
-$$
+$$x^2+y^2=0$$
 
 The only solution is:
 
-$$
-(0,0,0)
-$$
+$$(0,0,0)$$
 
 The cross-section is a single point.
 
@@ -190,9 +150,7 @@ The cross-section is a single point.
 
 The equation requires:
 
-$$
-x^2+y^2=c
-$$
+$$x^2+y^2=c$$
 
 This is impossible because the sum of two squares cannot be negative.
 
@@ -210,21 +168,15 @@ We can check two important examples.
 
 Set:
 
-$$
-x=0
-$$
+$$x=0$$
 
 Substitute into the proposed equation:
 
-$$
-z=0^2+y^2
-$$
+$$z=0^2+y^2$$
 
 Simplify:
 
-$$
-\boxed{z=y^2}
-$$
+$$\boxed{z=y^2}$$
 
 This is a parabola in the $yz$-plane.
 
@@ -238,21 +190,15 @@ Its features are:
 
 Set:
 
-$$
-y=0
-$$
+$$y=0$$
 
 Substitute into the proposed equation:
 
-$$
-z=x^2+0^2
-$$
+$$z=x^2+0^2$$
 
 Simplify:
 
-$$
-\boxed{z=x^2}
-$$
+$$\boxed{z=x^2}$$
 
 This is a parabola in the $xz$-plane.
 
@@ -266,23 +212,17 @@ Its features are:
 
 A general vertical plane through the $Oz$ axis can be described by:
 
-$$
-y=mx
-$$
+$$y=mx$$
 
 where $m$ is a real constant.
 
 Substitute into the proposed equation:
 
-$$
-z=x^2+(mx)^2
-$$
+$$z=x^2+(mx)^2$$
 
 Simplify:
 
-$$
-z=(1+m^2)x^2
-$$
+$$z=(1+m^2)x^2$$
 
 Since $1+m^2>0$, this is also a parabola.
 
@@ -294,41 +234,27 @@ This verifies the third condition.
 
 Choose the point:
 
-$$
-P=(1,1,2)
-$$
+$$P=(1,1,2)$$
 
 Substitute its coordinates into the proposed equation:
 
-$$
-z=x^2+y^2
-$$
+$$z=x^2+y^2$$
 
-$$
-2=1^2+1^2
-$$
+$$2=1^2+1^2$$
 
-$$
-2=1+1
-$$
+$$2=1+1$$
 
-$$
-\boxed{2=2}
-$$
+$$\boxed{2=2}$$
 
 The point belongs to the proposed surface.
 
 It also lies on the horizontal cross-section $z=2$, whose equation is:
 
-$$
-x^2+y^2=2
-$$
+$$x^2+y^2=2$$
 
 Substituting $(1,1)$:
 
-$$
-1^2+1^2=2
-$$
+$$1^2+1^2=2$$
 
 The point satisfies both equations.
 
@@ -342,26 +268,31 @@ The proposed surface has the following characteristics:
 - The circles become larger as $z$ increases.
 - Its vertical cross-sections through the $Oz$ axis are parabolas.
 
-Its shape resembles a bowl.
+Its shape resembles an upward-opening round bowl with a single vertex at $(0,0,0)$ that widens as $z$ grows:
 
 ```text
-                  z
-                  |
-                  |
-               .-----.
-             /         \
-            /           \
-           /             \
-          /               \
-         /                 \
-        /                   \
-       /_____________________\
-               (0,0,0)
+                    z
+                    ^
+                    |
+              . - ~ ~ ~ - .          <-- wider circular cross-section (z = c > 0)
+           .'       |       '.
+          (---------+---------)
+           '.       |       .'
+            \   . - ~ - .   /        <-- smaller circular cross-section
+             \ (----+----) /
+              \  ' - - '  /
+               '.   |   .'           <-- parabolic walls (z = x^2 + y^2)
+                 ' .|. '
+         -----------+-----------> y
+                   / \
+                  / (0,0,0)          <-- single vertex point at z = 0
+                 v
+                x
 
-          Circular paraboloid
+       Circular paraboloid (single vertex at z = 0, expanding upward)
 ```
 
-The sketch illustrates the upward-opening bowl shape. The horizontal cross-sections are concentric circles.
+The sketch illustrates the single vertex at the origin $(0,0,0)$ and the circular horizontal cross-sections expanding upward as $z$ increases.
 
 The surface is called an **elliptic paraboloid**, specifically a circular paraboloid.
 
