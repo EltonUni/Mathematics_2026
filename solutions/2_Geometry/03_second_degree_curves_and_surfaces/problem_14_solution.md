@@ -4,15 +4,11 @@
 
 Compare
 
-$$
-x^2+y^2=z^2
-$$
+$$x^2+y^2=z^2$$
 
 and
 
-$$
-x^2+y^2=4
-$$
+$$x^2+y^2=4$$
 
 For each surface, describe the cross-sections $z=c$, $x=0$, and $y=0$, make a sketch, and explain why the radius of the cross-section depends on $z$ in the first case but is constant in the second.
 
@@ -22,9 +18,7 @@ To distinguish a cone from a cylinder, examine how their horizontal cross-sectio
 
 A circle centered at the origin in a horizontal plane has the equation:
 
-$$
-x^2+y^2=r^2
-$$
+$$x^2+y^2=r^2$$
 
 where $r$ is its radius.
 
@@ -46,39 +40,27 @@ The main difference is whether the equation contains $z$.
 
 Set:
 
-$$
-z=c
-$$
+$$z=c$$
 
 Substitute into the original equation:
 
-$$
-x^2+y^2=c^2
-$$
+$$x^2+y^2=c^2$$
 
 Therefore:
 
-$$
-\boxed{x^2+y^2=c^2}
-$$
+$$\boxed{x^2+y^2=c^2}$$
 
 Compare this with the canonical circle equation:
 
-$$
-x^2+y^2=r^2
-$$
+$$x^2+y^2=r^2$$
 
 We obtain:
 
-$$
-r^2=c^2
-$$
+$$r^2=c^2$$
 
 Therefore, the radius is:
 
-$$
-\boxed{r=\lvert c\rvert}
-$$
+$$\boxed{r=\lvert c\rvert}$$
 
 The radius depends on the absolute value of the height.
 
@@ -88,67 +70,47 @@ The radius depends on the absolute value of the height.
 
 Substitute $c=0$:
 
-$$
-x^2+y^2=0
-$$
+$$x^2+y^2=0$$
 
 The only solution is:
 
-$$
-x=0,\qquad y=0
-$$
+$$x=0,\qquad y=0$$
 
 Therefore, the cross-section is a single point:
 
-$$
-\boxed{(0,0,0)}
-$$
+$$\boxed{(0,0,0)}$$
 
 **Case 2: $z=1$**
 
 Substitute $c=1$:
 
-$$
-x^2+y^2=1
-$$
+$$x^2+y^2=1$$
 
 The cross-section is a circle with radius:
 
-$$
-\boxed{r=1}
-$$
+$$\boxed{r=1}$$
 
 **Case 3: $z=2$**
 
 Substitute $c=2$:
 
-$$
-x^2+y^2=4
-$$
+$$x^2+y^2=4$$
 
 The cross-section is a circle with radius:
 
-$$
-\boxed{r=2}
-$$
+$$\boxed{r=2}$$
 
 **Case 4: $z=-2$**
 
 Substitute $c=-2$:
 
-$$
-x^2+y^2=(-2)^2
-$$
+$$x^2+y^2=(-2)^2$$
 
-$$
-x^2+y^2=4
-$$
+$$x^2+y^2=4$$
 
 The cross-section is also a circle with radius:
 
-$$
-\boxed{r=2}
-$$
+$$\boxed{r=2}$$
 
 The cross-sections at $z=2$ and $z=-2$ have identical radii because the equation contains $z^2$.
 
@@ -156,33 +118,23 @@ The cross-sections at $z=2$ and $z=-2$ have identical radii because the equation
 
 Set:
 
-$$
-x=0
-$$
+$$x=0$$
 
 Substitute into the original equation:
 
-$$
-0^2+y^2=z^2
-$$
+$$0^2+y^2=z^2$$
 
 Simplify:
 
-$$
-y^2=z^2
-$$
+$$y^2=z^2$$
 
 Factor the difference of squares:
 
-$$
-(y-z)(y+z)=0
-$$
+$$(y-z)(y+z)=0$$
 
 Therefore:
 
-$$
-\boxed{y=z\quad\text{or}\quad y=-z}
-$$
+$$\boxed{y=z\quad\text{or}\quad y=-z}$$
 
 The cross-section consists of two intersecting straight lines in the $yz$-plane.
 
@@ -192,33 +144,23 @@ Both lines pass through the origin.
 
 Set:
 
-$$
-y=0
-$$
+$$y=0$$
 
 Substitute into the original equation:
 
-$$
-x^2+0^2=z^2
-$$
+$$x^2+0^2=z^2$$
 
 Simplify:
 
-$$
-x^2=z^2
-$$
+$$x^2=z^2$$
 
 Factor:
 
-$$
-(x-z)(x+z)=0
-$$
+$$(x-z)(x+z)=0$$
 
 Therefore:
 
-$$
-\boxed{x=z\quad\text{or}\quad x=-z}
-$$
+$$\boxed{x=z\quad\text{or}\quad x=-z}$$
 
 The cross-section consists of two intersecting straight lines in the $xz$-plane.
 
@@ -235,35 +177,49 @@ The surface has the following characteristics:
 - Cross-sections above and below the origin have equal radii at equal distances from the origin.
 - Vertical cross-sections through the $Oz$ axis consist of two intersecting straight lines.
 
-The surface is a double cone.
+The surface is a double cone with both nappes meeting at a single sharp vertex at $(0,0,0)$ and widening linearly as $\lvert z \rvert$ increases:
 
 ```text
-                 z
-                 |
-                 /\
-                /  \
-               /    \
-              /      \
-             /        \
-            /          \
-           /            \
-          /              \
-         /                \
-        /__________________\
-        \                  /
-         \                /
-          \              /
-           \            /
-            \          /
-             \        /
-              \      /
-               \    /
-                \  /
-                 \/
-                 |
+                      z
+                      ^
+                      |
+           . - ~ ~ ~ ~ ~ ~ - .        <-- wide upper circle (z > 0, r = |z|)
+        .'            |            '.
+       (--------------+--------------)
+        '.            |            .'
+          \           |           /
+           \          |          /
+            \         |         /
+             \        |        /
+              \       |       /
+               \      |      /
+                \     |     /
+                 \    |    /
+                  \   |   /
+                   \  |  /
+                    \ | /
+         ------------(0,0,0)--------> y   <-- single apex where both nappes meet
+                    / | \
+                   /  |  \
+                  /   |   \
+                 /    |    \
+                /     |     \
+               /      |      \
+              /       |       \
+             /        |        \
+            /         |         \
+           /          |          \
+          /           |           \
+        .'            |            '.
+       (--------------+--------------)
+        '.            |            .'
+           ' - ~ ~ ~ ~ ~ ~ - '        <-- wide lower circle (z < 0, r = |z|)
+                      |
+
+       Double cone (single vertex at (0,0,0), widening as |z| grows)
 ```
 
-The upper and lower parts meet at the vertex $(0,0,0)$.
+The upper and lower nappes meet at the single vertex $(0,0,0)$ and widen outward as $\lvert z \rvert$ increases.
 
 ---
 
@@ -273,39 +229,27 @@ The upper and lower parts meet at the vertex $(0,0,0)$.
 
 Set:
 
-$$
-z=c
-$$
+$$z=c$$
 
 However, the original equation does not contain $z$:
 
-$$
-x^2+y^2=4
-$$
+$$x^2+y^2=4$$
 
 Therefore, the horizontal cross-section remains:
 
-$$
-\boxed{x^2+y^2=4}
-$$
+$$\boxed{x^2+y^2=4}$$
 
 Compare this with the circle equation:
 
-$$
-x^2+y^2=r^2
-$$
+$$x^2+y^2=r^2$$
 
 We obtain:
 
-$$
-r^2=4
-$$
+$$r^2=4$$
 
 Therefore:
 
-$$
-\boxed{r=2}
-$$
+$$\boxed{r=2}$$
 
 The radius is always $2$, regardless of the value of $c$.
 
@@ -322,27 +266,19 @@ Every horizontal cross-section is an identical circle.
 
 Set:
 
-$$
-x=0
-$$
+$$x=0$$
 
 Substitute into the original equation:
 
-$$
-0^2+y^2=4
-$$
+$$0^2+y^2=4$$
 
 Simplify:
 
-$$
-y^2=4
-$$
+$$y^2=4$$
 
 Therefore:
 
-$$
-\boxed{y=2\quad\text{or}\quad y=-2}
-$$
+$$\boxed{y=2\quad\text{or}\quad y=-2}$$
 
 These equations describe two straight lines parallel to the $z$-axis in the $yz$-plane.
 
@@ -352,27 +288,19 @@ The value of $z$ can be any real number.
 
 Set:
 
-$$
-y=0
-$$
+$$y=0$$
 
 Substitute into the original equation:
 
-$$
-x^2+0^2=4
-$$
+$$x^2+0^2=4$$
 
 Simplify:
 
-$$
-x^2=4
-$$
+$$x^2=4$$
 
 Therefore:
 
-$$
-\boxed{x=2\quad\text{or}\quad x=-2}
-$$
+$$\boxed{x=2\quad\text{or}\quad x=-2}$$
 
 These equations describe two straight lines parallel to the $z$-axis in the $xz$-plane.
 
@@ -388,25 +316,35 @@ The surface has the following characteristics:
 - The radius does not change with height.
 - The vertical cross-sections through the $Oz$ axis consist of two parallel straight lines.
 
-The surface is an infinite circular cylinder.
+The surface is an infinite circular cylinder:
 
 ```text
-             __________
-           /          /|
-          /__________/ |
-          |          | |
-          |          | |
-          |          | |
-          |          | |
-          |          | |
-          |          | |
-          |          | /
-          |__________|/
+                      z
+                      ^
+                      |
+               . - ~ ~ ~ - .          <-- constant radius r = 2
+            .'        |        '.
+           (----------+----------)
+            '.        |        .'
+              |       |       |
+              |       |       |
+              |   . - ~ - .   |
+              | .'    |    '. |
+         -----+-------+-------+-----> y
+              | '.  (0,0,0) .' |
+              |   ' - - - '   |
+              |       |       |
+              |       |       |
+            .'        |        '.
+           (----------+----------)
+            '.        |        .'
+               ' - ~ ~ ~ - '          <-- constant radius r = 2
+                      |
 
-          Radius = 2
+       Circular cylinder (constant radius r = 2 for all z)
 ```
 
-The cylinder extends infinitely in both directions along the $z$-axis.
+The cylinder extends infinitely in both directions along the $z$-axis with constant radius $r=2$.
 
 ---
 
